@@ -119,7 +119,7 @@
       "gridPos": {
         "x": 6,
         "y": 8,
-        "w": 18,
+        "w": 10,
         "h": 8
       },
       "datasource": {
@@ -130,6 +130,34 @@
         {
           "refId": "A",
           "expr": "{service=\"lab14-app\"} | json | level=\"ERROR\""
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "type": "timeseries",
+      "title": "p95 by route",
+      "gridPos": {
+        "x": 16,
+        "y": 8,
+        "w": 8,
+        "h": 8
+      },
+      "datasource": {
+        "type": "prometheus",
+        "uid": "prometheus"
+      },
+      "fieldConfig": {
+        "defaults": {
+          "unit": "s",
+          "min": 0
+        }
+      },
+      "targets": [
+        {
+          "refId": "A",
+          "expr": "histogram_quantile(0.95, sum by (route, le) (rate(http_request_duration_seconds_bucket{job=\"lab14-app\"}[1m])))",
+          "legendFormat": "{{route}}"
         }
       ]
     }
