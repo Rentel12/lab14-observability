@@ -1,0 +1,25 @@
+﻿$ git log --oneline -5
+34651d4 Link alert annotations to the public runbooks
+78ee940 Add the p95 by route dashboard panel
+6b43446 Build the Practice 14 observability stack
+$ git ls-files
+.gitignore
+README.md
+app/Dockerfile
+app/app.py
+app/requirements.txt
+compose.yaml
+dashboards/lab14.json
+defense.md
+monitoring/alertmanager.yml
+monitoring/config.alloy
+monitoring/grafana/provisioning/dashboards/dashboards.yml
+monitoring/grafana/provisioning/datasources/datasources.yml
+monitoring/loki.yml
+monitoring/prometheus.yml
+monitoring/receiver.py
+monitoring/rules.yml
+runbooks/app-down.md
+runbooks/high-error-rate.md
+$ git check-ignore .env
+.env

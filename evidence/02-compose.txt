@@ -1,0 +1,9 @@
+$ docker compose ps
+NAME                   IMAGE                       COMMAND                  SERVICE        CREATED          STATUS          PORTS
+lab14-alertmanager-1   prom/alertmanager:v0.35.0   "/bin/alertmanager -…"   alertmanager   10 minutes ago   Up 10 minutes   127.0.0.1:9093->9093/tcp
+lab14-alloy-1          grafana/alloy:v1.22.0       "/bin/alloy run /etc…"   alloy          7 minutes ago    Up 7 minutes    127.0.0.1:12345->12345/tcp
+lab14-grafana-1        grafana/grafana:13.3.1      "/run.sh"                grafana        3 minutes ago    Up 3 minutes    127.0.0.1:3000->3000/tcp
+lab14-lab14-app-1      lab14-app:1.0.0             "python app.py"          lab14-app      26 minutes ago   Up 17 seconds   127.0.0.1:8000->8000/tcp
+lab14-loki-1           grafana/loki:3.6.22         "/usr/bin/loki -conf…"   loki           26 minutes ago   Up 26 minutes   127.0.0.1:3100->3100/tcp
+lab14-prometheus-1     prom/prometheus:v3.16.0     "/bin/prometheus --c…"   prometheus     26 minutes ago   Up 26 minutes   127.0.0.1:9090->9090/tcp
+lab14-webhook-1        python:3.12-slim            "python -u /receiver…"   webhook        26 minutes ago   Up 26 minutes

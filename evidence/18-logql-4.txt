@@ -1,0 +1,52 @@
+{service="lab14-app"} | json | duration_ms > 500 | line_format "{{.duration_ms}}ms {{.path}} {{.request_id}}"
+
+{'detected_level': 'info', 'duration_ms': '611.6', 'level': 'INFO', 'method': 'GET', 'msg': 'request', 'path': '/api/orders', 'project': 'lab14', 'request_id': '70e8ebfe98604fef', 'service': 'lab14-app', 'service_name': 'lab14-app', 'status': '200', 'ts': '2026-12-03T18:51:48.879+00:00'}
+611.6ms /api/orders 70e8ebfe98604fef
+{'detected_level': 'info', 'duration_ms': '615.6', 'level': 'INFO', 'method': 'GET', 'msg': 'request', 'path': '/api/orders', 'project': 'lab14', 'request_id': '20f39521df9a4f10', 'service': 'lab14-app', 'service_name': 'lab14-app', 'status': '200', 'ts': '2026-12-03T18:52:03.655+00:00'}
+615.6ms /api/orders 20f39521df9a4f10
+{'detected_level': 'info', 'duration_ms': '618.6', 'level': 'INFO', 'method': 'GET', 'msg': 'request', 'path': '/api/orders', 'project': 'lab14', 'request_id': 'a7848729b5f84bd2', 'service': 'lab14-app', 'service_name': 'lab14-app', 'status': '200', 'ts': '2026-12-03T18:51:57.450+00:00'}
+618.6ms /api/orders a7848729b5f84bd2
+{'detected_level': 'info', 'duration_ms': '621.3', 'level': 'INFO', 'method': 'GET', 'msg': 'request', 'path': '/api/orders', 'project': 'lab14', 'request_id': 'ef62a7127c814957', 'service': 'lab14-app', 'service_name': 'lab14-app', 'status': '200', 'ts': '2026-12-03T18:52:02.904+00:00'}
+621.3ms /api/orders ef62a7127c814957
+{'detected_level': 'info', 'duration_ms': '629.2', 'level': 'INFO', 'method': 'GET', 'msg': 'request', 'path': '/api/orders', 'project': 'lab14', 'request_id': 'd4d61e4ad01e44fa', 'service': 'lab14-app', 'service_name': 'lab14-app', 'status': '200', 'ts': '2026-12-03T18:51:59.797+00:00'}
+629.2ms /api/orders d4d61e4ad01e44fa
+{'detected_level': 'info', 'duration_ms': '630.3', 'level': 'INFO', 'method': 'GET', 'msg': 'request', 'path': '/api/orders', 'project': 'lab14', 'request_id': '78f6092f78f94413', 'service': 'lab14-app', 'service_name': 'lab14-app', 'status': '200', 'ts': '2026-12-03T18:51:56.677+00:00'}
+630.3ms /api/orders 78f6092f78f94413
+{'detected_level': 'info', 'duration_ms': '630.6', 'level': 'INFO', 'method': 'GET', 'msg': 'request', 'path': '/api/orders', 'project': 'lab14', 'request_id': '077d9c64cf274b88', 'service': 'lab14-app', 'service_name': 'lab14-app', 'status': '200', 'ts': '2026-12-03T18:51:49.651+00:00'}
+630.6ms /api/orders 077d9c64cf274b88
+{'detected_level': 'info', 'duration_ms': '637.9', 'level': 'INFO', 'method': 'GET', 'msg': 'request', 'path': '/api/orders', 'project': 'lab14', 'request_id': '72e91b9a59b0407a', 'service': 'lab14-app', 'service_name': 'lab14-app', 'status': '200', 'ts': '2026-12-03T18:52:06.817+00:00'}
+637.9ms /api/orders 72e91b9a59b0407a
+{'detected_level': 'info', 'duration_ms': '639.0', 'level': 'INFO', 'method': 'GET', 'msg': 'request', 'path': '/api/orders', 'project': 'lab14', 'request_id': '62bcc2a62c19462a', 'service': 'lab14-app', 'service_name': 'lab14-app', 'status': '200', 'ts': '2026-12-03T18:52:02.142+00:00'}
+639.0ms /api/orders 62bcc2a62c19462a
+{'detected_level': 'info', 'duration_ms': '639.6', 'level': 'INFO', 'method': 'GET', 'msg': 'request', 'path': '/api/orders', 'project': 'lab14', 'request_id': '997234659a2a46bb', 'service': 'lab14-app', 'service_name': 'lab14-app', 'status': '200', 'ts': '2026-12-03T18:51:51.209+00:00'}
+639.6ms /api/orders 997234659a2a46bb
+{'detected_level': 'info', 'duration_ms': '640.8', 'level': 'INFO', 'method': 'GET', 'msg': 'request', 'path': '/api/orders', 'project': 'lab14', 'request_id': '484d4d9c0a4b48ab', 'service': 'lab14-app', 'service_name': 'lab14-app', 'status': '200', 'ts': '2026-12-03T18:52:06.026+00:00'}
+640.8ms /api/orders 484d4d9c0a4b48ab
+{'detected_level': 'info', 'duration_ms': '642.4', 'level': 'INFO', 'method': 'GET', 'msg': 'request', 'path': '/api/orders', 'project': 'lab14', 'request_id': '4b087e5b1aed4e36', 'service': 'lab14-app', 'service_name': 'lab14-app', 'status': '200', 'ts': '2026-12-03T18:51:54.332+00:00'}
+642.4ms /api/orders 4b087e5b1aed4e36
+{'detected_level': 'info', 'duration_ms': '643.2', 'level': 'INFO', 'method': 'GET', 'msg': 'request', 'path': '/api/orders', 'project': 'lab14', 'request_id': '0c2e1b3455134ad3', 'service': 'lab14-app', 'service_name': 'lab14-app', 'status': '200', 'ts': '2026-12-03T18:51:59.032+00:00'}
+643.2ms /api/orders 0c2e1b3455134ad3
+{'detected_level': 'info', 'duration_ms': '644.5', 'level': 'INFO', 'method': 'GET', 'msg': 'request', 'path': '/api/orders', 'project': 'lab14', 'request_id': 'df6d9dd5fc914ef7', 'service': 'lab14-app', 'service_name': 'lab14-app', 'status': '200', 'ts': '2026-12-03T18:51:55.117+00:00'}
+644.5ms /api/orders df6d9dd5fc914ef7
+{'detected_level': 'info', 'duration_ms': '645.9', 'level': 'INFO', 'method': 'GET', 'msg': 'request', 'path': '/api/orders', 'project': 'lab14', 'request_id': '1d0a85099e6946d7', 'service': 'lab14-app', 'service_name': 'lab14-app', 'status': '200', 'ts': '2026-12-03T18:51:53.552+00:00'}
+645.9ms /api/orders 1d0a85099e6946d7
+{'detected_level': 'info', 'duration_ms': '647.2', 'level': 'INFO', 'method': 'GET', 'msg': 'request', 'path': '/api/orders', 'project': 'lab14', 'request_id': 'e5e766580e684de4', 'service': 'lab14-app', 'service_name': 'lab14-app', 'status': '200', 'ts': '2026-12-03T18:51:52.772+00:00'}
+647.2ms /api/orders e5e766580e684de4
+{'detected_level': 'info', 'duration_ms': '648.0', 'level': 'INFO', 'method': 'GET', 'msg': 'request', 'path': '/api/orders', 'project': 'lab14', 'request_id': '109a91bd17204581', 'service': 'lab14-app', 'service_name': 'lab14-app', 'status': '200', 'ts': '2026-12-03T18:52:05.246+00:00'}
+648.0ms /api/orders 109a91bd17204581
+{'detected_level': 'info', 'duration_ms': '649.7', 'level': 'INFO', 'method': 'GET', 'msg': 'request', 'path': '/api/orders', 'project': 'lab14', 'request_id': '71906e04e60e4dfa', 'service': 'lab14-app', 'service_name': 'lab14-app', 'status': '200', 'ts': '2026-12-03T18:52:00.586+00:00'}
+649.7ms /api/orders 71906e04e60e4dfa
+{'detected_level': 'info', 'duration_ms': '651.1', 'level': 'INFO', 'method': 'GET', 'msg': 'request', 'path': '/api/orders', 'project': 'lab14', 'request_id': '7c4b405697af4064', 'service': 'lab14-app', 'service_name': 'lab14-app', 'status': '200', 'ts': '2026-12-03T18:51:50.434+00:00'}
+651.1ms /api/orders 7c4b405697af4064
+{'detected_level': 'info', 'duration_ms': '651.5', 'level': 'INFO', 'method': 'GET', 'msg': 'request', 'path': '/api/orders', 'project': 'lab14', 'request_id': 'e411c1744fbc4fe4', 'service': 'lab14-app', 'service_name': 'lab14-app', 'status': '200', 'ts': '2026-12-03T18:51:58.250+00:00'}
+651.5ms /api/orders e411c1744fbc4fe4
+{'detected_level': 'info', 'duration_ms': '654.0', 'level': 'INFO', 'method': 'GET', 'msg': 'request', 'path': '/api/orders', 'project': 'lab14', 'request_id': '3296a93706e94596', 'service': 'lab14-app', 'service_name': 'lab14-app', 'status': '200', 'ts': '2026-12-03T18:51:55.904+00:00'}
+654.0ms /api/orders 3296a93706e94596
+{'detected_level': 'info', 'duration_ms': '654.5', 'level': 'INFO', 'method': 'GET', 'msg': 'request', 'path': '/api/orders', 'project': 'lab14', 'request_id': '051d7023009c49c7', 'service': 'lab14-app', 'service_name': 'lab14-app', 'status': '200', 'ts': '2026-12-03T18:51:51.991+00:00'}
+654.5ms /api/orders 051d7023009c49c7
+{'detected_level': 'info', 'duration_ms': '658.6', 'level': 'INFO', 'method': 'GET', 'msg': 'request', 'path': '/api/orders', 'project': 'lab14', 'request_id': 'b7fd6fa95aa642da', 'service': 'lab14-app', 'service_name': 'lab14-app', 'status': '200', 'ts': '2026-12-03T18:52:04.445+00:00'}
+658.6ms /api/orders b7fd6fa95aa642da
+{'detected_level': 'info', 'duration_ms': '659.4', 'level': 'INFO', 'method': 'GET', 'msg': 'request', 'path': '/api/orders', 'project': 'lab14', 'request_id': '26bc5de0e2464d95', 'service': 'lab14-app', 'service_name': 'lab14-app', 'status': '200', 'ts': '2026-12-03T18:52:07.623+00:00'}
+659.4ms /api/orders 26bc5de0e2464d95
+{'detected_level': 'info', 'duration_ms': '659.7', 'level': 'INFO', 'method': 'GET', 'msg': 'request', 'path': '/api/orders', 'project': 'lab14', 'request_id': '044317a73a5e4126', 'service': 'lab14-app', 'service_name': 'lab14-app', 'status': '200', 'ts': '2026-12-03T18:52:01.375+00:00'}
+659.7ms /api/orders 044317a73a5e4126

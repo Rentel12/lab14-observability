@@ -1,0 +1,5 @@
+GET /api/orders
+HTTP 200
+X-Request-ID: demo-daurenuly-daulet-1
+{"orders":[{"id":1,"total":1000},{"id":2,"total":2000},{"id":3,"total":3000}]}
+

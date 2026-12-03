@@ -1,0 +1,30 @@
+{
+  "annotations": {
+    "runbook_url": "https://github.com/Rentel12/lab14-observability/blob/main/runbooks/app-down.md",
+    "summary": "lab14-app: a target is down, or there are no targets at all"
+  },
+  "endsAt": "2026-12-03T19:00:51.954Z",
+  "fingerprint": "d64d9a9f1d4a6195",
+  "receivers": [
+    {
+      "name": "webhook"
+    }
+  ],
+  "startsAt": "2026-12-03T18:56:51.954Z",
+  "status": {
+    "inhibitedBy": [],
+    "mutedBy": [],
+    "silencedBy": [
+      "c80bf3f8-9c69-4134-b7ed-b05e1714723a"
+    ],
+    "state": "suppressed"
+  },
+  "updatedAt": "2026-12-03T18:56:51.965Z",
+  "generatorURL": "http://8fe2697e363b:9090/graph?g0.expr=up%7Bjob%3D%22lab14-app%22%7D+%3D%3D+0+or+absent%28up%7Bjob%3D%22lab14-app%22%7D%29&g0.tab=1",
+  "labels": {
+    "alertname": "AppDown",
+    "instance": "lab14-app:8000",
+    "job": "lab14-app",
+    "severity": "page"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "labels": {
+    "alertname": "HighErrorRate",
+    "job": "lab14-app",
+    "severity": "page"
+  },
+  "annotations": {
+    "runbook_url": "https://github.com/Rentel12/lab14-observability/blob/main/runbooks/high-error-rate.md",
+    "summary": "5xx ratio is 3.499% (> 2%)"
+  },
+  "state": "pending",
+  "activeAt": "2026-12-03T18:48:26.954485861Z",
+  "value": "3.498869489270351e-02"
+}

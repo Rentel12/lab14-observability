@@ -1,0 +1,8 @@
+{service="lab14-app"} |= "503"
+
+{'detected_level': 'error', 'project': 'lab14', 'service': 'lab14-app', 'service_name': 'lab14-app'}
+{"ts": "2026-12-03T18:49:42.409+00:00", "level": "ERROR", "msg": "request", "request_id": "9e15d5e0fdba4c19", "method": "GET", "path": "/api/orders", "status": 503, "duration_ms": 15.8}
+{"ts": "2026-12-03T18:49:41.946+00:00", "level": "ERROR", "msg": "request", "request_id": "46af0a6ad5694207", "method": "GET", "path": "/api/orders", "status": 503, "duration_ms": 51.5}
+{'detected_level': 'info', 'project': 'lab14', 'service': 'lab14-app', 'service_name': 'lab14-app'}
+{"ts": "2026-12-03T18:50:39.412+00:00", "level": "INFO", "msg": "request", "request_id": "5033d9dc8ff14993", "method": "GET", "path": "/api/orders", "status": 200, "duration_ms": 13.0}
+{"ts": "2026-12-03T18:50:06.182+00:00", "level": "INFO", "msg": "request", "request_id": "2d155038f4584585", "method": "GET", "path": "/api/orders", "status": 200, "duration_ms": 56.5}

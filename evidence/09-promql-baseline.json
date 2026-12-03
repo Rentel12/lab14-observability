@@ -1,0 +1,201 @@
+{
+  "evaluated_at": 1796323696.493,
+  "queries": {
+    "up{job=\"lab14-app\"}": [
+      {
+        "metric": {
+          "__name__": "up",
+          "instance": "lab14-app:8000",
+          "job": "lab14-app"
+        },
+        "value": [
+          1796323696.493,
+          "1"
+        ]
+      }
+    ],
+    "http_requests_total{job=\"lab14-app\"}": [
+      {
+        "metric": {
+          "__name__": "http_requests_total",
+          "instance": "lab14-app:8000",
+          "job": "lab14-app",
+          "method": "GET",
+          "route": "/api/orders",
+          "status": "200"
+        },
+        "value": [
+          1796323696.493,
+          "36"
+        ]
+      }
+    ],
+    "rate(http_requests_total{job=\"lab14-app\"}[1m])": [
+      {
+        "metric": {
+          "instance": "lab14-app:8000",
+          "job": "lab14-app",
+          "method": "GET",
+          "route": "/api/orders",
+          "status": "200"
+        },
+        "value": [
+          1796323696.493,
+          "0.6894166666666666"
+        ]
+      }
+    ],
+    "sum by (route) (rate(http_requests_total{job=\"lab14-app\"}[1m]))": [
+      {
+        "metric": {
+          "route": "/api/orders"
+        },
+        "value": [
+          1796323696.493,
+          "0.6894166666666666"
+        ]
+      }
+    ],
+    "sum(rate(http_requests_total{job=\"lab14-app\",status=~\"5..\"}[1m])) / sum(rate(http_requests_total{job=\"lab14-app\"}[1m]))": [],
+    "histogram_quantile(0.95, sum by (le) (rate(http_request_duration_seconds_bucket{job=\"lab14-app\"}[1m])))": [
+      {
+        "metric": {},
+        "value": [
+          1796323696.493,
+          "0.09958824026256094"
+        ]
+      }
+    ],
+    "job:http_request_duration_seconds:p95_1m": [
+      {
+        "metric": {
+          "__name__": "job:http_request_duration_seconds:p95_1m",
+          "job": "lab14-app"
+        },
+        "value": [
+          1796323696.493,
+          "0.09958824026256094"
+        ]
+      }
+    ],
+    "job:http_requests:rate1m": [
+      {
+        "metric": {
+          "__name__": "job:http_requests:rate1m",
+          "job": "lab14-app"
+        },
+        "value": [
+          1796323696.493,
+          "0.6894166666666666"
+        ]
+      }
+    ],
+    "job:http_errors:ratio_rate1m": []
+  },
+  "rule_groups": [
+    {
+      "name": "lab14-alerts",
+      "file": "/etc/prometheus/rules.yml",
+      "rules": [
+        {
+          "state": "inactive",
+          "name": "AppDown",
+          "query": "up{job=\"lab14-app\"} == 0 or absent(up{job=\"lab14-app\"})",
+          "duration": 30,
+          "keepFiringFor": 0,
+          "labels": {
+            "severity": "page"
+          },
+          "annotations": {
+            "runbook_url": "https://github.com/Rentel12/lab14-observability/blob/main/runbooks/app-down.md",
+            "summary": "lab14-app: a target is down, or there are no targets at all"
+          },
+          "alerts": [],
+          "health": "ok",
+          "evaluationTime": 0.02877093,
+          "lastEvaluation": "2026-12-03T18:48:11.956622912Z",
+          "type": "alerting"
+        },
+        {
+          "state": "inactive",
+          "name": "HighErrorRate",
+          "query": "job:http_errors:ratio_rate1m > 0.02 and job:http_requests:rate1m > 0.5",
+          "duration": 60,
+          "keepFiringFor": 0,
+          "labels": {
+            "severity": "page"
+          },
+          "annotations": {
+            "runbook_url": "https://github.com/Rentel12/lab14-observability/blob/main/runbooks/high-error-rate.md",
+            "summary": "5xx ratio is {{ $value | humanizePercentage }} (> 2%)"
+          },
+          "alerts": [],
+          "health": "ok",
+          "evaluationTime": 0.00385471,
+          "lastEvaluation": "2026-12-03T18:48:11.985470544Z",
+          "type": "alerting"
+        },
+        {
+          "state": "inactive",
+          "name": "HighLatencyP95",
+          "query": "job:http_request_duration_seconds:p95_1m{job=\"lab14-app\"} > 0.5",
+          "duration": 60,
+          "keepFiringFor": 0,
+          "labels": {
+            "severity": "ticket"
+          },
+          "annotations": {
+            "runbook_url": "https://github.com/Rentel12/lab14-observability/blob/main/runbooks/high-error-rate.md#highlatencyp95",
+            "summary": "p95 latency is {{ $value | humanizeDuration }} (> 500ms)"
+          },
+          "alerts": [],
+          "health": "ok",
+          "evaluationTime": 0.000580649,
+          "lastEvaluation": "2026-12-03T18:48:11.989535868Z",
+          "type": "alerting"
+        }
+      ],
+      "interval": 5,
+      "limit": 0,
+      "evaluationTime": 0.033635667,
+      "lastEvaluation": "2026-12-03T18:48:11.956496129Z"
+    },
+    {
+      "name": "lab14-recording",
+      "file": "/etc/prometheus/rules.yml",
+      "rules": [
+        {
+          "name": "job:http_requests:rate1m",
+          "query": "sum by (job) (rate(http_requests_total[1m]))",
+          "labels": {},
+          "health": "ok",
+          "evaluationTime": 0.060367258,
+          "lastEvaluation": "2026-12-03T18:48:16.495764293Z",
+          "type": "recording"
+        },
+        {
+          "name": "job:http_errors:ratio_rate1m",
+          "query": "sum by (job) (rate(http_requests_total{status=~\"5..\"}[1m])) / sum by (job) (rate(http_requests_total[1m]))",
+          "labels": {},
+          "health": "ok",
+          "evaluationTime": 0.002232072,
+          "lastEvaluation": "2026-12-03T18:48:16.55643473Z",
+          "type": "recording"
+        },
+        {
+          "name": "job:http_request_duration_seconds:p95_1m",
+          "query": "histogram_quantile(0.95, sum by (job, le) (rate(http_request_duration_seconds_bucket[1m])))",
+          "labels": {},
+          "health": "ok",
+          "evaluationTime": 0.002251537,
+          "lastEvaluation": "2026-12-03T18:48:16.558710495Z",
+          "type": "recording"
+        }
+      ],
+      "interval": 5,
+      "limit": 0,
+      "evaluationTime": 0.06554458,
+      "lastEvaluation": "2026-12-03T18:48:16.495449183Z"
+    }
+  ]
+}

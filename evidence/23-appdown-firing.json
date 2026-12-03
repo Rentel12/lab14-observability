@@ -1,0 +1,15 @@
+{
+  "labels": {
+    "alertname": "AppDown",
+    "instance": "lab14-app:8000",
+    "job": "lab14-app",
+    "severity": "page"
+  },
+  "annotations": {
+    "runbook_url": "https://github.com/Rentel12/lab14-observability/blob/main/runbooks/app-down.md",
+    "summary": "lab14-app: a target is down, or there are no targets at all"
+  },
+  "state": "firing",
+  "activeAt": "2026-12-03T18:54:26.954485861Z",
+  "value": "0e+00"
+}

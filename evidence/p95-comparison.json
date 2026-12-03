@@ -1,0 +1,11 @@
+{
+  "metric_seconds": [
+    1796323927.678,
+    "0.7374999999999999"
+  ],
+  "loki_milliseconds": [
+    1796323928,
+    "659.415"
+  ],
+  "loki_evaluation_step": "automatic"
+}

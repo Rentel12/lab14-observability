@@ -1,0 +1,14 @@
+{
+  "labels": {
+    "alertname": "HighLatencyP95",
+    "job": "lab14-app",
+    "severity": "ticket"
+  },
+  "annotations": {
+    "runbook_url": "https://github.com/Rentel12/lab14-observability/blob/main/runbooks/high-error-rate.md#highlatencyp95",
+    "summary": "p95 latency is 589.5ms (> 500ms)"
+  },
+  "state": "pending",
+  "activeAt": "2026-12-03T18:50:56.954485861Z",
+  "value": "5.894736842105265e-01"
+}

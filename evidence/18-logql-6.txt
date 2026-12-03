@@ -1,0 +1,3 @@
+quantile_over_time(0.95, {service="lab14-app"} | json | path="/api/orders" | unwrap duration_ms [1m]) by (path)
+
+{'path': '/api/orders'} (240 samples): ['659.7', '659.7', '659.7', '658.985', '658.875', '659.415']

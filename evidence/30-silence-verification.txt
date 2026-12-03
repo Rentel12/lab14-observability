@@ -1,0 +1,12 @@
+AppDown firing in Prometheus while suppressed by silence c80bf3f8-9c69-4134-b7ed-b05e1714723a
+Webhook AppDown firing count before maintenance: 1
+Webhook AppDown firing count after 65s of suppressed firing: 1
+
+webhook-1  | 2026-12-03T18:49:37.371895057Z 2026-12-03T18:49:37.366804+00:00 [FIRING] HighErrorRate severity=page :: 5xx ratio is 9.119% (> 2%)
+webhook-1  | 2026-12-03T18:50:37.149029599Z 2026-12-03T18:50:37.147018+00:00 [RESOLVED] HighErrorRate severity=page :: 5xx ratio is 2.201% (> 2%)
+webhook-1  | 2026-12-03T18:52:07.077023522Z 2026-12-03T18:52:07.071769+00:00 [FIRING] HighLatencyP95 severity=ticket :: p95 latency is 737.5ms (> 500ms)
+webhook-1  | 2026-12-03T18:53:06.979897943Z 2026-12-03T18:53:06.979438+00:00 [RESOLVED] HighLatencyP95 severity=ticket :: p95 latency is 543.7ms (> 500ms)
+webhook-1  | 2026-12-03T18:54:33.703920613Z 2026-12-03T18:54:33.627495+00:00 [FIRING] HighErrorRate severity=page :: 5xx ratio is 8.591% (> 2%)
+webhook-1  | 2026-12-03T18:55:07.075411555Z 2026-12-03T18:55:07.073336+00:00 [FIRING] AppDown severity=page :: lab14-app: a target is down, or there are no targets at all
+webhook-1  | 2026-12-03T18:55:32.215388266Z 2026-12-03T18:55:32.214710+00:00 [RESOLVED] HighErrorRate severity=page :: 5xx ratio is 3.448% (> 2%)
+webhook-1  | 2026-12-03T18:56:07.064644673Z 2026-12-03T18:56:07.063404+00:00 [RESOLVED] AppDown severity=page :: lab14-app: a target is down, or there are no targets at all

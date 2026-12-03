@@ -1,0 +1,5192 @@
+{
+  "{service=\"lab14-app\"}": [
+    {
+      "stream": {
+        "detected_level": "info",
+        "project": "lab14",
+        "service": "lab14-app",
+        "service_name": "lab14-app"
+      },
+      "values": [
+        [
+          "1796323927623852259",
+          "{\"ts\": \"2026-12-03T18:52:07.623+00:00\", \"level\": \"INFO\", \"msg\": \"request\", \"request_id\": \"26bc5de0e2464d95\", \"method\": \"GET\", \"path\": \"/api/orders\", \"status\": 200, \"duration_ms\": 659.4}"
+        ],
+        [
+          "1796323926817804809",
+          "{\"ts\": \"2026-12-03T18:52:06.817+00:00\", \"level\": \"INFO\", \"msg\": \"request\", \"request_id\": \"72e91b9a59b0407a\", \"method\": \"GET\", \"path\": \"/api/orders\", \"status\": 200, \"duration_ms\": 637.9}"
+        ],
+        [
+          "1796323926027361175",
+          "{\"ts\": \"2026-12-03T18:52:06.026+00:00\", \"level\": \"INFO\", \"msg\": \"request\", \"request_id\": \"484d4d9c0a4b48ab\", \"method\": \"GET\", \"path\": \"/api/orders\", \"status\": 200, \"duration_ms\": 640.8}"
+        ],
+        [
+          "1796323925246699082",
+          "{\"ts\": \"2026-12-03T18:52:05.246+00:00\", \"level\": \"INFO\", \"msg\": \"request\", \"request_id\": \"109a91bd17204581\", \"method\": \"GET\", \"path\": \"/api/orders\", \"status\": 200, \"duration_ms\": 648.0}"
+        ],
+        [
+          "1796323924445843141",
+          "{\"ts\": \"2026-12-03T18:52:04.445+00:00\", \"level\": \"INFO\", \"msg\": \"request\", \"request_id\": \"b7fd6fa95aa642da\", \"method\": \"GET\", \"path\": \"/api/orders\", \"status\": 200, \"duration_ms\": 658.6}"
+        ],
+        [
+          "1796323923657915956",
+          "{\"ts\": \"2026-12-03T18:52:03.655+00:00\", \"level\": \"INFO\", \"msg\": \"request\", \"request_id\": \"20f39521df9a4f10\", \"method\": \"GET\", \"path\": \"/api/orders\", \"status\": 200, \"duration_ms\": 615.6}"
+        ],
+        [
+          "1796323922904459451",
+          "{\"ts\": \"2026-12-03T18:52:02.904+00:00\", \"level\": \"INFO\", \"msg\": \"request\", \"request_id\": \"ef62a7127c814957\", \"method\": \"GET\", \"path\": \"/api/orders\", \"status\": 200, \"duration_ms\": 621.3}"
+        ],
+        [
+          "1796323922142426890",
+          "{\"ts\": \"2026-12-03T18:52:02.142+00:00\", \"level\": \"INFO\", \"msg\": \"request\", \"request_id\": \"62bcc2a62c19462a\", \"method\": \"GET\", \"path\": \"/api/orders\", \"status\": 200, \"duration_ms\": 639.0}"
+        ],
+        [
+          "1796323921375818249",
+          "{\"ts\": \"2026-12-03T18:52:01.375+00:00\", \"level\": \"INFO\", \"msg\": \"request\", \"request_id\": \"044317a73a5e4126\", \"method\": \"GET\", \"path\": \"/api/orders\", \"status\": 200, \"duration_ms\": 659.7}"
+        ],
+        [
+          "1796323920586557090",
+          "{\"ts\": \"2026-12-03T18:52:00.586+00:00\", \"level\": \"INFO\", \"msg\": \"request\", \"request_id\": \"71906e04e60e4dfa\", \"method\": \"GET\", \"path\": \"/api/orders\", \"status\": 200, \"duration_ms\": 649.7}"
+        ],
+        [
+          "1796323919798546397",
+          "{\"ts\": \"2026-12-03T18:51:59.797+00:00\", \"level\": \"INFO\", \"msg\": \"request\", \"request_id\": \"d4d61e4ad01e44fa\", \"method\": \"GET\", \"path\": \"/api/orders\", \"status\": 200, \"duration_ms\": 629.2}"
+        ],
+        [
+          "1796323919033079057",
+          "{\"ts\": \"2026-12-03T18:51:59.032+00:00\", \"level\": \"INFO\", \"msg\": \"request\", \"request_id\": \"0c2e1b3455134ad3\", \"method\": \"GET\", \"path\": \"/api/orders\", \"status\": 200, \"duration_ms\": 643.2}"
+        ],
+        [
+          "1796323918250997211",
+          "{\"ts\": \"2026-12-03T18:51:58.250+00:00\", \"level\": \"INFO\", \"msg\": \"request\", \"request_id\": \"e411c1744fbc4fe4\", \"method\": \"GET\", \"path\": \"/api/orders\", \"status\": 200, \"duration_ms\": 651.5}"
+        ],
+        [
+          "1796323917451384376",
+          "{\"ts\": \"2026-12-03T18:51:57.450+00:00\", \"level\": \"INFO\", \"msg\": \"request\", \"request_id\": \"a7848729b5f84bd2\", \"method\": \"GET\", \"path\": \"/api/orders\", \"status\": 200, \"duration_ms\": 618.6}"
+        ],
+        [
+          "1796323916677664447",
+          "{\"ts\": \"2026-12-03T18:51:56.677+00:00\", \"level\": \"INFO\", \"msg\": \"request\", \"request_id\": \"78f6092f78f94413\", \"method\": \"GET\", \"path\": \"/api/orders\", \"status\": 200, \"duration_ms\": 630.3}"
+        ],
+        [
+          "1796323915905601290",
+          "{\"ts\": \"2026-12-03T18:51:55.904+00:00\", \"level\": \"INFO\", \"msg\": \"request\", \"request_id\": \"3296a93706e94596\", \"method\": \"GET\", \"path\": \"/api/orders\", \"status\": 200, \"duration_ms\": 654.0}"
+        ],
+        [
+          "1796323915117907450",
+          "{\"ts\": \"2026-12-03T18:51:55.117+00:00\", \"level\": \"INFO\", \"msg\": \"request\", \"request_id\": \"df6d9dd5fc914ef7\", \"method\": \"GET\", \"path\": \"/api/orders\", \"status\": 200, \"duration_ms\": 644.5}"
+        ],
+        [
+          "1796323914333830539",
+          "{\"ts\": \"2026-12-03T18:51:54.332+00:00\", \"level\": \"INFO\", \"msg\": \"request\", \"request_id\": \"4b087e5b1aed4e36\", \"method\": \"GET\", \"path\": \"/api/orders\", \"status\": 200, \"duration_ms\": 642.4}"
+        ],
+        [
+          "1796323913553410403",
+          "{\"ts\": \"2026-12-03T18:51:53.552+00:00\", \"level\": \"INFO\", \"msg\": \"request\", \"request_id\": \"1d0a85099e6946d7\", \"method\": \"GET\", \"path\": \"/api/orders\", \"status\": 200, \"duration_ms\": 645.9}"
+        ],
+        [
+          "1796323912772419534",
+          "{\"ts\": \"2026-12-03T18:51:52.772+00:00\", \"level\": \"INFO\", \"msg\": \"request\", \"request_id\": \"e5e766580e684de4\", \"method\": \"GET\", \"path\": \"/api/orders\", \"status\": 200, \"duration_ms\": 647.2}"
+        ],
+        [
+          "1796323911992112674",
+          "{\"ts\": \"2026-12-03T18:51:51.991+00:00\", \"level\": \"INFO\", \"msg\": \"request\", \"request_id\": \"051d7023009c49c7\", \"method\": \"GET\", \"path\": \"/api/orders\", \"status\": 200, \"duration_ms\": 654.5}"
+        ],
+        [
+          "1796323911210000202",
+          "{\"ts\": \"2026-12-03T18:51:51.209+00:00\", \"level\": \"INFO\", \"msg\": \"request\", \"request_id\": \"997234659a2a46bb\", \"method\": \"GET\", \"path\": \"/api/orders\", \"status\": 200, \"duration_ms\": 639.6}"
+        ],
+        [
+          "1796323910435198338",
+          "{\"ts\": \"2026-12-03T18:51:50.434+00:00\", \"level\": \"INFO\", \"msg\": \"request\", \"request_id\": \"7c4b405697af4064\", \"method\": \"GET\", \"path\": \"/api/orders\", \"status\": 200, \"duration_ms\": 651.1}"
+        ],
+        [
+          "1796323909651759708",
+          "{\"ts\": \"2026-12-03T18:51:49.651+00:00\", \"level\": \"INFO\", \"msg\": \"request\", \"request_id\": \"077d9c64cf274b88\", \"method\": \"GET\", \"path\": \"/api/orders\", \"status\": 200, \"duration_ms\": 630.6}"
+        ],
+        [
+          "1796323908880104381",
+          "{\"ts\": \"2026-12-03T18:51:48.879+00:00\", \"level\": \"INFO\", \"msg\": \"request\", \"request_id\": \"70e8ebfe98604fef\", \"method\": \"GET\", \"path\": \"/api/orders\", \"status\": 200, \"duration_ms\": 611.6}"
+        ]
+      ]
+    }
+  ],
+  "{service=\"lab14-app\"} |= \"503\"": [
+    {
+      "stream": {
+        "detected_level": "error",
+        "project": "lab14",
+        "service": "lab14-app",
+        "service_name": "lab14-app"
+      },
+      "values": [
+        [
+          "1796323782409698879",
+          "{\"ts\": \"2026-12-03T18:49:42.409+00:00\", \"level\": \"ERROR\", \"msg\": \"request\", \"request_id\": \"9e15d5e0fdba4c19\", \"method\": \"GET\", \"path\": \"/api/orders\", \"status\": 503, \"duration_ms\": 15.8}"
+        ],
+        [
+          "1796323781946661643",
+          "{\"ts\": \"2026-12-03T18:49:41.946+00:00\", \"level\": \"ERROR\", \"msg\": \"request\", \"request_id\": \"46af0a6ad5694207\", \"method\": \"GET\", \"path\": \"/api/orders\", \"status\": 503, \"duration_ms\": 51.5}"
+        ],
+        [
+          "1796323773597013536",
+          "{\"ts\": \"2026-12-03T18:49:33.596+00:00\", \"level\": \"ERROR\", \"msg\": \"request\", \"request_id\": \"0ca46d1945d649ad\", \"method\": \"GET\", \"path\": \"/api/orders\", \"status\": 503, \"duration_ms\": 36.1}"
+        ],
+        [
+          "1796323772875428895",
+          "{\"ts\": \"2026-12-03T18:49:32.875+00:00\", \"level\": \"ERROR\", \"msg\": \"request\", \"request_id\": \"79f38ae025564591\", \"method\": \"GET\", \"path\": \"/api/orders\", \"status\": 503, \"duration_ms\": 20.7}"
+        ],
+        [
+          "1796323769696553884",
+          "{\"ts\": \"2026-12-03T18:49:29.696+00:00\", \"level\": \"ERROR\", \"msg\": \"request\", \"request_id\": \"897d45252ddc4424\", \"method\": \"GET\", \"path\": \"/api/orders\", \"status\": 503, \"duration_ms\": 21.3}"
+        ],
+        [
+          "1796323760478497086",
+          "{\"ts\": \"2026-12-03T18:49:20.478+00:00\", \"level\": \"ERROR\", \"msg\": \"request\", \"request_id\": \"eef899bb6b694854\", \"method\": \"GET\", \"path\": \"/api/orders\", \"status\": 503, \"duration_ms\": 33.8}"
+        ],
+        [
+          "1796323758150685702",
+          "{\"ts\": \"2026-12-03T18:49:18.150+00:00\", \"level\": \"ERROR\", \"msg\": \"request\", \"request_id\": \"e6722f6b338c47b9\", \"method\": \"GET\", \"path\": \"/api/orders\", \"status\": 503, \"duration_ms\": 31.7}"
+        ],
+        [
+          "1796323749822618833",
+          "{\"ts\": \"2026-12-03T18:49:09.822+00:00\", \"level\": \"ERROR\", \"msg\": \"request\", \"request_id\": \"dd287f7e4f2e4f3e\", \"method\": \"GET\", \"path\": \"/api/orders\", \"status\": 503, \"duration_ms\": 48.3}"
+        ],
+        [
+          "1796323748267437077",
+          "{\"ts\": \"2026-12-03T18:49:08.267+00:00\", \"level\": \"ERROR\", \"msg\": \"request\", \"request_id\": \"194e147826414dff\", \"method\": \"GET\", \"path\": \"/api/orders\", \"status\": 503, \"duration_ms\": 44.6}"
+        ],
+        [
+          "1796323745853438704",
+          "{\"ts\": \"2026-12-03T18:49:05.852+00:00\", \"level\": \"ERROR\", \"msg\": \"request\", \"request_id\": \"a96940d20be34906\", \"method\": \"GET\", \"path\": \"/api/orders\", \"status\": 503, \"duration_ms\": 57.0}"
+        ],
+        [
+          "1796323743618337081",
+          "{\"ts\": \"2026-12-03T18:49:03.618+00:00\", \"level\": \"ERROR\", \"msg\": \"request\", \"request_id\": \"8683198dc7aa4b41\", \"method\": \"GET\", \"path\": \"/api/orders\", \"status\": 503, \"duration_ms\": 22.4}"
+        ],
+        [
+          "1796323742205485332",
+          "{\"ts\": \"2026-12-03T18:49:02.205+00:00\", \"level\": \"ERROR\", \"msg\": \"request\", \"request_id\": \"a7a42658e7254dfc\", \"method\": \"GET\", \"path\": \"/api/orders\", \"status\": 503, \"duration_ms\": 37.1}"
+        ],
+        [
+          "1796323740922862148",
+          "{\"ts\": \"2026-12-03T18:49:00.922+00:00\", \"level\": \"ERROR\", \"msg\": \"request\", \"request_id\": \"7ed887bc626d4cbe\", \"method\": \"GET\", \"path\": \"/api/orders\", \"status\": 503, \"duration_ms\": 47.8}"
+        ],
+        [
+          "1796323739203806635",
+          "{\"ts\": \"2026-12-03T18:48:59.203+00:00\", \"level\": \"ERROR\", \"msg\": \"request\", \"request_id\": \"f062cf8316c84bb0\", \"method\": \"GET\", \"path\": \"/api/orders\", \"status\": 503, \"duration_ms\": 59.2}"
+        ],
+        [
+          "1796323739004715154",
+          "{\"ts\": \"2026-12-03T18:48:59.004+00:00\", \"level\": \"ERROR\", \"msg\": \"request\", \"request_id\": \"891b749fbb4b4803\", \"method\": \"GET\", \"path\": \"/api/orders\", \"status\": 503, \"duration_ms\": 27.0}"
+        ],
+        [
+          "1796323737407432019",
+          "{\"ts\": \"2026-12-03T18:48:57.407+00:00\", \"level\": \"ERROR\", \"msg\": \"request\", \"request_id\": \"9e6fddde4a264c15\", \"method\": \"GET\", \"path\": \"/api/orders\", \"status\": 503, \"duration_ms\": 23.4}"
+        ],
+        [
+          "1796323736537317766",
+          "{\"ts\": \"2026-12-03T18:48:56.537+00:00\", \"level\": \"ERROR\", \"msg\": \"request\", \"request_id\": \"8a3a98a496364260\", \"method\": \"GET\", \"path\": \"/api/orders\", \"status\": 503, \"duration_ms\": 13.5}"
+        ],
+        [
+          "1796323735085526763",
+          "{\"ts\": \"2026-12-03T18:48:55.085+00:00\", \"level\": \"ERROR\", \"msg\": \"request\", \"request_id\": \"1df97ce65fba44d0\", \"method\": \"GET\", \"path\": \"/api/orders\", \"status\": 503, \"duration_ms\": 15.8}"
+        ],
+        [
+          "1796323734753363815",
+          "{\"ts\": \"2026-12-03T18:48:54.753+00:00\", \"level\": \"ERROR\", \"msg\": \"request\", \"request_id\": \"3eca0c5bb75f4d6e\", \"method\": \"GET\", \"path\": \"/api/orders\", \"status\": 503, \"duration_ms\": 25.4}"
+        ]
+      ]
+    },
+    {
+      "stream": {
+        "detected_level": "info",
+        "project": "lab14",
+        "service": "lab14-app",
+        "service_name": "lab14-app"
+      },
+      "values": [
+        [
+          "1796323839412657858",
+          "{\"ts\": \"2026-12-03T18:50:39.412+00:00\", \"level\": \"INFO\", \"msg\": \"request\", \"request_id\": \"5033d9dc8ff14993\", \"method\": \"GET\", \"path\": \"/api/orders\", \"status\": 200, \"duration_ms\": 13.0}"
+        ],
+        [
+          "1796323806183296883",
+          "{\"ts\": \"2026-12-03T18:50:06.182+00:00\", \"level\": \"INFO\", \"msg\": \"request\", \"request_id\": \"2d155038f4584585\", \"method\": \"GET\", \"path\": \"/api/orders\", \"status\": 200, \"duration_ms\": 56.5}"
+        ],
+        [
+          "1796323795186690838",
+          "{\"ts\": \"2026-12-03T18:49:55.186+00:00\", \"level\": \"INFO\", \"msg\": \"request\", \"request_id\": \"e67496c121fb4503\", \"method\": \"GET\", \"path\": \"/api/orders\", \"status\": 200, \"duration_ms\": 33.2}"
+        ],
+        [
+          "1796323776755060826",
+          "{\"ts\": \"2026-12-03T18:49:36.754+00:00\", \"level\": \"INFO\", \"msg\": \"request\", \"request_id\": \"b1969df9503c43ff\", \"method\": \"GET\", \"path\": \"/api/orders\", \"status\": 200, \"duration_ms\": 26.8}"
+        ],
+        [
+          "1796323773757605611",
+          "{\"ts\": \"2026-12-03T18:49:33.756+00:00\", \"level\": \"INFO\", \"msg\": \"request\", \"request_id\": \"ee7b1650310d4441\", \"method\": \"GET\", \"path\": \"/api/orders\", \"status\": 200, \"duration_ms\": 17.5}"
+        ],
+        [
+          "1796323762822036650",
+          "{\"ts\": \"2026-12-03T18:49:22.821+00:00\", \"level\": \"INFO\", \"msg\": \"request\", \"request_id\": \"8a318c35036d455e\", \"method\": \"GET\", \"path\": \"/api/orders\", \"status\": 200, \"duration_ms\": 39.2}"
+        ]
+      ]
+    }
+  ],
+  "{service=\"lab14-app\"} | json | status >= 500": [
+    {
+      "stream": {
+        "detected_level": "error",
+        "duration_ms": "13.5",
+        "level": "ERROR",
+        "method": "GET",
+        "msg": "request",
+        "path": "/api/orders",
+        "project": "lab14",
+        "request_id": "8a3a98a496364260",
+        "service": "lab14-app",
+        "service_name": "lab14-app",
+        "status": "503",
+        "ts": "2026-12-03T18:48:56.537+00:00"
+      },
+      "values": [
+        [
+          "1796323736537317766",
+          "{\"ts\": \"2026-12-03T18:48:56.537+00:00\", \"level\": \"ERROR\", \"msg\": \"request\", \"request_id\": \"8a3a98a496364260\", \"method\": \"GET\", \"path\": \"/api/orders\", \"status\": 503, \"duration_ms\": 13.5}"
+        ]
+      ]
+    },
+    {
+      "stream": {
+        "detected_level": "error",
+        "duration_ms": "15.8",
+        "level": "ERROR",
+        "method": "GET",
+        "msg": "request",
+        "path": "/api/orders",
+        "project": "lab14",
+        "request_id": "1df97ce65fba44d0",
+        "service": "lab14-app",
+        "service_name": "lab14-app",
+        "status": "503",
+        "ts": "2026-12-03T18:48:55.085+00:00"
+      },
+      "values": [
+        [
+          "1796323735085526763",
+          "{\"ts\": \"2026-12-03T18:48:55.085+00:00\", \"level\": \"ERROR\", \"msg\": \"request\", \"request_id\": \"1df97ce65fba44d0\", \"method\": \"GET\", \"path\": \"/api/orders\", \"status\": 503, \"duration_ms\": 15.8}"
+        ]
+      ]
+    },
+    {
+      "stream": {
+        "detected_level": "error",
+        "duration_ms": "15.8",
+        "level": "ERROR",
+        "method": "GET",
+        "msg": "request",
+        "path": "/api/orders",
+        "project": "lab14",
+        "request_id": "9e15d5e0fdba4c19",
+        "service": "lab14-app",
+        "service_name": "lab14-app",
+        "status": "503",
+        "ts": "2026-12-03T18:49:42.409+00:00"
+      },
+      "values": [
+        [
+          "1796323782409698879",
+          "{\"ts\": \"2026-12-03T18:49:42.409+00:00\", \"level\": \"ERROR\", \"msg\": \"request\", \"request_id\": \"9e15d5e0fdba4c19\", \"method\": \"GET\", \"path\": \"/api/orders\", \"status\": 503, \"duration_ms\": 15.8}"
+        ]
+      ]
+    },
+    {
+      "stream": {
+        "detected_level": "error",
+        "duration_ms": "18.7",
+        "level": "ERROR",
+        "method": "GET",
+        "msg": "request",
+        "path": "/api/orders",
+        "project": "lab14",
+        "request_id": "359644438a8c4f18",
+        "service": "lab14-app",
+        "service_name": "lab14-app",
+        "status": "503",
+        "ts": "2026-12-03T18:48:54.053+00:00"
+      },
+      "values": [
+        [
+          "1796323734054067285",
+          "{\"ts\": \"2026-12-03T18:48:54.053+00:00\", \"level\": \"ERROR\", \"msg\": \"request\", \"request_id\": \"359644438a8c4f18\", \"method\": \"GET\", \"path\": \"/api/orders\", \"status\": 503, \"duration_ms\": 18.7}"
+        ]
+      ]
+    },
+    {
+      "stream": {
+        "detected_level": "error",
+        "duration_ms": "20.7",
+        "level": "ERROR",
+        "method": "GET",
+        "msg": "request",
+        "path": "/api/orders",
+        "project": "lab14",
+        "request_id": "79f38ae025564591",
+        "service": "lab14-app",
+        "service_name": "lab14-app",
+        "status": "503",
+        "ts": "2026-12-03T18:49:32.875+00:00"
+      },
+      "values": [
+        [
+          "1796323772875428895",
+          "{\"ts\": \"2026-12-03T18:49:32.875+00:00\", \"level\": \"ERROR\", \"msg\": \"request\", \"request_id\": \"79f38ae025564591\", \"method\": \"GET\", \"path\": \"/api/orders\", \"status\": 503, \"duration_ms\": 20.7}"
+        ]
+      ]
+    },
+    {
+      "stream": {
+        "detected_level": "error",
+        "duration_ms": "21.3",
+        "level": "ERROR",
+        "method": "GET",
+        "msg": "request",
+        "path": "/api/orders",
+        "project": "lab14",
+        "request_id": "897d45252ddc4424",
+        "service": "lab14-app",
+        "service_name": "lab14-app",
+        "status": "503",
+        "ts": "2026-12-03T18:49:29.696+00:00"
+      },
+      "values": [
+        [
+          "1796323769696553884",
+          "{\"ts\": \"2026-12-03T18:49:29.696+00:00\", \"level\": \"ERROR\", \"msg\": \"request\", \"request_id\": \"897d45252ddc4424\", \"method\": \"GET\", \"path\": \"/api/orders\", \"status\": 503, \"duration_ms\": 21.3}"
+        ]
+      ]
+    },
+    {
+      "stream": {
+        "detected_level": "error",
+        "duration_ms": "22.4",
+        "level": "ERROR",
+        "method": "GET",
+        "msg": "request",
+        "path": "/api/orders",
+        "project": "lab14",
+        "request_id": "8683198dc7aa4b41",
+        "service": "lab14-app",
+        "service_name": "lab14-app",
+        "status": "503",
+        "ts": "2026-12-03T18:49:03.618+00:00"
+      },
+      "values": [
+        [
+          "1796323743618337081",
+          "{\"ts\": \"2026-12-03T18:49:03.618+00:00\", \"level\": \"ERROR\", \"msg\": \"request\", \"request_id\": \"8683198dc7aa4b41\", \"method\": \"GET\", \"path\": \"/api/orders\", \"status\": 503, \"duration_ms\": 22.4}"
+        ]
+      ]
+    },
+    {
+      "stream": {
+        "detected_level": "error",
+        "duration_ms": "23.4",
+        "level": "ERROR",
+        "method": "GET",
+        "msg": "request",
+        "path": "/api/orders",
+        "project": "lab14",
+        "request_id": "9e6fddde4a264c15",
+        "service": "lab14-app",
+        "service_name": "lab14-app",
+        "status": "503",
+        "ts": "2026-12-03T18:48:57.407+00:00"
+      },
+      "values": [
+        [
+          "1796323737407432019",
+          "{\"ts\": \"2026-12-03T18:48:57.407+00:00\", \"level\": \"ERROR\", \"msg\": \"request\", \"request_id\": \"9e6fddde4a264c15\", \"method\": \"GET\", \"path\": \"/api/orders\", \"status\": 503, \"duration_ms\": 23.4}"
+        ]
+      ]
+    },
+    {
+      "stream": {
+        "detected_level": "error",
+        "duration_ms": "25.4",
+        "level": "ERROR",
+        "method": "GET",
+        "msg": "request",
+        "path": "/api/orders",
+        "project": "lab14",
+        "request_id": "3eca0c5bb75f4d6e",
+        "service": "lab14-app",
+        "service_name": "lab14-app",
+        "status": "503",
+        "ts": "2026-12-03T18:48:54.753+00:00"
+      },
+      "values": [
+        [
+          "1796323734753363815",
+          "{\"ts\": \"2026-12-03T18:48:54.753+00:00\", \"level\": \"ERROR\", \"msg\": \"request\", \"request_id\": \"3eca0c5bb75f4d6e\", \"method\": \"GET\", \"path\": \"/api/orders\", \"status\": 503, \"duration_ms\": 25.4}"
+        ]
+      ]
+    },
+    {
+      "stream": {
+        "detected_level": "error",
+        "duration_ms": "27.0",
+        "level": "ERROR",
+        "method": "GET",
+        "msg": "request",
+        "path": "/api/orders",
+        "project": "lab14",
+        "request_id": "891b749fbb4b4803",
+        "service": "lab14-app",
+        "service_name": "lab14-app",
+        "status": "503",
+        "ts": "2026-12-03T18:48:59.004+00:00"
+      },
+      "values": [
+        [
+          "1796323739004715154",
+          "{\"ts\": \"2026-12-03T18:48:59.004+00:00\", \"level\": \"ERROR\", \"msg\": \"request\", \"request_id\": \"891b749fbb4b4803\", \"method\": \"GET\", \"path\": \"/api/orders\", \"status\": 503, \"duration_ms\": 27.0}"
+        ]
+      ]
+    },
+    {
+      "stream": {
+        "detected_level": "error",
+        "duration_ms": "27.0",
+        "level": "ERROR",
+        "method": "GET",
+        "msg": "request",
+        "path": "/api/orders",
+        "project": "lab14",
+        "request_id": "b97e6829c0cb4b5b",
+        "service": "lab14-app",
+        "service_name": "lab14-app",
+        "status": "503",
+        "ts": "2026-12-03T18:48:52.668+00:00"
+      },
+      "values": [
+        [
+          "1796323732669072200",
+          "{\"ts\": \"2026-12-03T18:48:52.668+00:00\", \"level\": \"ERROR\", \"msg\": \"request\", \"request_id\": \"b97e6829c0cb4b5b\", \"method\": \"GET\", \"path\": \"/api/orders\", \"status\": 503, \"duration_ms\": 27.0}"
+        ]
+      ]
+    },
+    {
+      "stream": {
+        "detected_level": "error",
+        "duration_ms": "31.7",
+        "level": "ERROR",
+        "method": "GET",
+        "msg": "request",
+        "path": "/api/orders",
+        "project": "lab14",
+        "request_id": "e6722f6b338c47b9",
+        "service": "lab14-app",
+        "service_name": "lab14-app",
+        "status": "503",
+        "ts": "2026-12-03T18:49:18.150+00:00"
+      },
+      "values": [
+        [
+          "1796323758150685702",
+          "{\"ts\": \"2026-12-03T18:49:18.150+00:00\", \"level\": \"ERROR\", \"msg\": \"request\", \"request_id\": \"e6722f6b338c47b9\", \"method\": \"GET\", \"path\": \"/api/orders\", \"status\": 503, \"duration_ms\": 31.7}"
+        ]
+      ]
+    },
+    {
+      "stream": {
+        "detected_level": "error",
+        "duration_ms": "33.8",
+        "level": "ERROR",
+        "method": "GET",
+        "msg": "request",
+        "path": "/api/orders",
+        "project": "lab14",
+        "request_id": "eef899bb6b694854",
+        "service": "lab14-app",
+        "service_name": "lab14-app",
+        "status": "503",
+        "ts": "2026-12-03T18:49:20.478+00:00"
+      },
+      "values": [
+        [
+          "1796323760478497086",
+          "{\"ts\": \"2026-12-03T18:49:20.478+00:00\", \"level\": \"ERROR\", \"msg\": \"request\", \"request_id\": \"eef899bb6b694854\", \"method\": \"GET\", \"path\": \"/api/orders\", \"status\": 503, \"duration_ms\": 33.8}"
+        ]
+      ]
+    },
+    {
+      "stream": {
+        "detected_level": "error",
+        "duration_ms": "35.5",
+        "level": "ERROR",
+        "method": "GET",
+        "msg": "request",
+        "path": "/api/orders",
+        "project": "lab14",
+        "request_id": "ebd90ab2f11143d9",
+        "service": "lab14-app",
+        "service_name": "lab14-app",
+        "status": "503",
+        "ts": "2026-12-03T18:48:46.249+00:00"
+      },
+      "values": [
+        [
+          "1796323726249917352",
+          "{\"ts\": \"2026-12-03T18:48:46.249+00:00\", \"level\": \"ERROR\", \"msg\": \"request\", \"request_id\": \"ebd90ab2f11143d9\", \"method\": \"GET\", \"path\": \"/api/orders\", \"status\": 503, \"duration_ms\": 35.5}"
+        ]
+      ]
+    },
+    {
+      "stream": {
+        "detected_level": "error",
+        "duration_ms": "36.1",
+        "level": "ERROR",
+        "method": "GET",
+        "msg": "request",
+        "path": "/api/orders",
+        "project": "lab14",
+        "request_id": "0ca46d1945d649ad",
+        "service": "lab14-app",
+        "service_name": "lab14-app",
+        "status": "503",
+        "ts": "2026-12-03T18:49:33.596+00:00"
+      },
+      "values": [
+        [
+          "1796323773597013536",
+          "{\"ts\": \"2026-12-03T18:49:33.596+00:00\", \"level\": \"ERROR\", \"msg\": \"request\", \"request_id\": \"0ca46d1945d649ad\", \"method\": \"GET\", \"path\": \"/api/orders\", \"status\": 503, \"duration_ms\": 36.1}"
+        ]
+      ]
+    },
+    {
+      "stream": {
+        "detected_level": "error",
+        "duration_ms": "37.1",
+        "level": "ERROR",
+        "method": "GET",
+        "msg": "request",
+        "path": "/api/orders",
+        "project": "lab14",
+        "request_id": "a7a42658e7254dfc",
+        "service": "lab14-app",
+        "service_name": "lab14-app",
+        "status": "503",
+        "ts": "2026-12-03T18:49:02.205+00:00"
+      },
+      "values": [
+        [
+          "1796323742205485332",
+          "{\"ts\": \"2026-12-03T18:49:02.205+00:00\", \"level\": \"ERROR\", \"msg\": \"request\", \"request_id\": \"a7a42658e7254dfc\", \"method\": \"GET\", \"path\": \"/api/orders\", \"status\": 503, \"duration_ms\": 37.1}"
+        ]
+      ]
+    },
+    {
+      "stream": {
+        "detected_level": "error",
+        "duration_ms": "44.1",
+        "level": "ERROR",
+        "method": "GET",
+        "msg": "request",
+        "path": "/api/orders",
+        "project": "lab14",
+        "request_id": "14d03581b8ba469e",
+        "service": "lab14-app",
+        "service_name": "lab14-app",
+        "status": "503",
+        "ts": "2026-12-03T18:48:51.467+00:00"
+      },
+      "values": [
+        [
+          "1796323731468374668",
+          "{\"ts\": \"2026-12-03T18:48:51.467+00:00\", \"level\": \"ERROR\", \"msg\": \"request\", \"request_id\": \"14d03581b8ba469e\", \"method\": \"GET\", \"path\": \"/api/orders\", \"status\": 503, \"duration_ms\": 44.1}"
+        ]
+      ]
+    },
+    {
+      "stream": {
+        "detected_level": "error",
+        "duration_ms": "44.6",
+        "level": "ERROR",
+        "method": "GET",
+        "msg": "request",
+        "path": "/api/orders",
+        "project": "lab14",
+        "request_id": "194e147826414dff",
+        "service": "lab14-app",
+        "service_name": "lab14-app",
+        "status": "503",
+        "ts": "2026-12-03T18:49:08.267+00:00"
+      },
+      "values": [
+        [
+          "1796323748267437077",
+          "{\"ts\": \"2026-12-03T18:49:08.267+00:00\", \"level\": \"ERROR\", \"msg\": \"request\", \"request_id\": \"194e147826414dff\", \"method\": \"GET\", \"path\": \"/api/orders\", \"status\": 503, \"duration_ms\": 44.6}"
+        ]
+      ]
+    },
+    {
+      "stream": {
+        "detected_level": "error",
+        "duration_ms": "47.4",
+        "level": "ERROR",
+        "method": "GET",
+        "msg": "request",
+        "path": "/api/orders",
+        "project": "lab14",
+        "request_id": "9dcce27769554d00",
+        "service": "lab14-app",
+        "service_name": "lab14-app",
+        "status": "503",
+        "ts": "2026-12-03T18:48:46.767+00:00"
+      },
+      "values": [
+        [
+          "1796323726767248750",
+          "{\"ts\": \"2026-12-03T18:48:46.767+00:00\", \"level\": \"ERROR\", \"msg\": \"request\", \"request_id\": \"9dcce27769554d00\", \"method\": \"GET\", \"path\": \"/api/orders\", \"status\": 503, \"duration_ms\": 47.4}"
+        ]
+      ]
+    },
+    {
+      "stream": {
+        "detected_level": "error",
+        "duration_ms": "47.8",
+        "level": "ERROR",
+        "method": "GET",
+        "msg": "request",
+        "path": "/api/orders",
+        "project": "lab14",
+        "request_id": "7ed887bc626d4cbe",
+        "service": "lab14-app",
+        "service_name": "lab14-app",
+        "status": "503",
+        "ts": "2026-12-03T18:49:00.922+00:00"
+      },
+      "values": [
+        [
+          "1796323740922862148",
+          "{\"ts\": \"2026-12-03T18:49:00.922+00:00\", \"level\": \"ERROR\", \"msg\": \"request\", \"request_id\": \"7ed887bc626d4cbe\", \"method\": \"GET\", \"path\": \"/api/orders\", \"status\": 503, \"duration_ms\": 47.8}"
+        ]
+      ]
+    },
+    {
+      "stream": {
+        "detected_level": "error",
+        "duration_ms": "48.3",
+        "level": "ERROR",
+        "method": "GET",
+        "msg": "request",
+        "path": "/api/orders",
+        "project": "lab14",
+        "request_id": "dd287f7e4f2e4f3e",
+        "service": "lab14-app",
+        "service_name": "lab14-app",
+        "status": "503",
+        "ts": "2026-12-03T18:49:09.822+00:00"
+      },
+      "values": [
+        [
+          "1796323749822618833",
+          "{\"ts\": \"2026-12-03T18:49:09.822+00:00\", \"level\": \"ERROR\", \"msg\": \"request\", \"request_id\": \"dd287f7e4f2e4f3e\", \"method\": \"GET\", \"path\": \"/api/orders\", \"status\": 503, \"duration_ms\": 48.3}"
+        ]
+      ]
+    },
+    {
+      "stream": {
+        "detected_level": "error",
+        "duration_ms": "51.5",
+        "level": "ERROR",
+        "method": "GET",
+        "msg": "request",
+        "path": "/api/orders",
+        "project": "lab14",
+        "request_id": "46af0a6ad5694207",
+        "service": "lab14-app",
+        "service_name": "lab14-app",
+        "status": "503",
+        "ts": "2026-12-03T18:49:41.946+00:00"
+      },
+      "values": [
+        [
+          "1796323781946661643",
+          "{\"ts\": \"2026-12-03T18:49:41.946+00:00\", \"level\": \"ERROR\", \"msg\": \"request\", \"request_id\": \"46af0a6ad5694207\", \"method\": \"GET\", \"path\": \"/api/orders\", \"status\": 503, \"duration_ms\": 51.5}"
+        ]
+      ]
+    },
+    {
+      "stream": {
+        "detected_level": "error",
+        "duration_ms": "54.5",
+        "level": "ERROR",
+        "method": "GET",
+        "msg": "request",
+        "path": "/api/orders",
+        "project": "lab14",
+        "request_id": "d7c3362a0070475e",
+        "service": "lab14-app",
+        "service_name": "lab14-app",
+        "status": "503",
+        "ts": "2026-12-03T18:48:48.678+00:00"
+      },
+      "values": [
+        [
+          "1796323728679377884",
+          "{\"ts\": \"2026-12-03T18:48:48.678+00:00\", \"level\": \"ERROR\", \"msg\": \"request\", \"request_id\": \"d7c3362a0070475e\", \"method\": \"GET\", \"path\": \"/api/orders\", \"status\": 503, \"duration_ms\": 54.5}"
+        ]
+      ]
+    },
+    {
+      "stream": {
+        "detected_level": "error",
+        "duration_ms": "57.0",
+        "level": "ERROR",
+        "method": "GET",
+        "msg": "request",
+        "path": "/api/orders",
+        "project": "lab14",
+        "request_id": "a96940d20be34906",
+        "service": "lab14-app",
+        "service_name": "lab14-app",
+        "status": "503",
+        "ts": "2026-12-03T18:49:05.852+00:00"
+      },
+      "values": [
+        [
+          "1796323745853438704",
+          "{\"ts\": \"2026-12-03T18:49:05.852+00:00\", \"level\": \"ERROR\", \"msg\": \"request\", \"request_id\": \"a96940d20be34906\", \"method\": \"GET\", \"path\": \"/api/orders\", \"status\": 503, \"duration_ms\": 57.0}"
+        ]
+      ]
+    },
+    {
+      "stream": {
+        "detected_level": "error",
+        "duration_ms": "59.2",
+        "level": "ERROR",
+        "method": "GET",
+        "msg": "request",
+        "path": "/api/orders",
+        "project": "lab14",
+        "request_id": "f062cf8316c84bb0",
+        "service": "lab14-app",
+        "service_name": "lab14-app",
+        "status": "503",
+        "ts": "2026-12-03T18:48:59.203+00:00"
+      },
+      "values": [
+        [
+          "1796323739203806635",
+          "{\"ts\": \"2026-12-03T18:48:59.203+00:00\", \"level\": \"ERROR\", \"msg\": \"request\", \"request_id\": \"f062cf8316c84bb0\", \"method\": \"GET\", \"path\": \"/api/orders\", \"status\": 503, \"duration_ms\": 59.2}"
+        ]
+      ]
+    }
+  ],
+  "{service=\"lab14-app\"} | json | duration_ms > 500 | line_format \"{{.duration_ms}}ms {{.path}} {{.request_id}}\"": [
+    {
+      "stream": {
+        "detected_level": "info",
+        "duration_ms": "611.6",
+        "level": "INFO",
+        "method": "GET",
+        "msg": "request",
+        "path": "/api/orders",
+        "project": "lab14",
+        "request_id": "70e8ebfe98604fef",
+        "service": "lab14-app",
+        "service_name": "lab14-app",
+        "status": "200",
+        "ts": "2026-12-03T18:51:48.879+00:00"
+      },
+      "values": [
+        [
+          "1796323908880104381",
+          "611.6ms /api/orders 70e8ebfe98604fef"
+        ]
+      ]
+    },
+    {
+      "stream": {
+        "detected_level": "info",
+        "duration_ms": "615.6",
+        "level": "INFO",
+        "method": "GET",
+        "msg": "request",
+        "path": "/api/orders",
+        "project": "lab14",
+        "request_id": "20f39521df9a4f10",
+        "service": "lab14-app",
+        "service_name": "lab14-app",
+        "status": "200",
+        "ts": "2026-12-03T18:52:03.655+00:00"
+      },
+      "values": [
+        [
+          "1796323923657915956",
+          "615.6ms /api/orders 20f39521df9a4f10"
+        ]
+      ]
+    },
+    {
+      "stream": {
+        "detected_level": "info",
+        "duration_ms": "618.6",
+        "level": "INFO",
+        "method": "GET",
+        "msg": "request",
+        "path": "/api/orders",
+        "project": "lab14",
+        "request_id": "a7848729b5f84bd2",
+        "service": "lab14-app",
+        "service_name": "lab14-app",
+        "status": "200",
+        "ts": "2026-12-03T18:51:57.450+00:00"
+      },
+      "values": [
+        [
+          "1796323917451384376",
+          "618.6ms /api/orders a7848729b5f84bd2"
+        ]
+      ]
+    },
+    {
+      "stream": {
+        "detected_level": "info",
+        "duration_ms": "621.3",
+        "level": "INFO",
+        "method": "GET",
+        "msg": "request",
+        "path": "/api/orders",
+        "project": "lab14",
+        "request_id": "ef62a7127c814957",
+        "service": "lab14-app",
+        "service_name": "lab14-app",
+        "status": "200",
+        "ts": "2026-12-03T18:52:02.904+00:00"
+      },
+      "values": [
+        [
+          "1796323922904459451",
+          "621.3ms /api/orders ef62a7127c814957"
+        ]
+      ]
+    },
+    {
+      "stream": {
+        "detected_level": "info",
+        "duration_ms": "629.2",
+        "level": "INFO",
+        "method": "GET",
+        "msg": "request",
+        "path": "/api/orders",
+        "project": "lab14",
+        "request_id": "d4d61e4ad01e44fa",
+        "service": "lab14-app",
+        "service_name": "lab14-app",
+        "status": "200",
+        "ts": "2026-12-03T18:51:59.797+00:00"
+      },
+      "values": [
+        [
+          "1796323919798546397",
+          "629.2ms /api/orders d4d61e4ad01e44fa"
+        ]
+      ]
+    },
+    {
+      "stream": {
+        "detected_level": "info",
+        "duration_ms": "630.3",
+        "level": "INFO",
+        "method": "GET",
+        "msg": "request",
+        "path": "/api/orders",
+        "project": "lab14",
+        "request_id": "78f6092f78f94413",
+        "service": "lab14-app",
+        "service_name": "lab14-app",
+        "status": "200",
+        "ts": "2026-12-03T18:51:56.677+00:00"
+      },
+      "values": [
+        [
+          "1796323916677664447",
+          "630.3ms /api/orders 78f6092f78f94413"
+        ]
+      ]
+    },
+    {
+      "stream": {
+        "detected_level": "info",
+        "duration_ms": "630.6",
+        "level": "INFO",
+        "method": "GET",
+        "msg": "request",
+        "path": "/api/orders",
+        "project": "lab14",
+        "request_id": "077d9c64cf274b88",
+        "service": "lab14-app",
+        "service_name": "lab14-app",
+        "status": "200",
+        "ts": "2026-12-03T18:51:49.651+00:00"
+      },
+      "values": [
+        [
+          "1796323909651759708",
+          "630.6ms /api/orders 077d9c64cf274b88"
+        ]
+      ]
+    },
+    {
+      "stream": {
+        "detected_level": "info",
+        "duration_ms": "637.9",
+        "level": "INFO",
+        "method": "GET",
+        "msg": "request",
+        "path": "/api/orders",
+        "project": "lab14",
+        "request_id": "72e91b9a59b0407a",
+        "service": "lab14-app",
+        "service_name": "lab14-app",
+        "status": "200",
+        "ts": "2026-12-03T18:52:06.817+00:00"
+      },
+      "values": [
+        [
+          "1796323926817804809",
+          "637.9ms /api/orders 72e91b9a59b0407a"
+        ]
+      ]
+    },
+    {
+      "stream": {
+        "detected_level": "info",
+        "duration_ms": "639.0",
+        "level": "INFO",
+        "method": "GET",
+        "msg": "request",
+        "path": "/api/orders",
+        "project": "lab14",
+        "request_id": "62bcc2a62c19462a",
+        "service": "lab14-app",
+        "service_name": "lab14-app",
+        "status": "200",
+        "ts": "2026-12-03T18:52:02.142+00:00"
+      },
+      "values": [
+        [
+          "1796323922142426890",
+          "639.0ms /api/orders 62bcc2a62c19462a"
+        ]
+      ]
+    },
+    {
+      "stream": {
+        "detected_level": "info",
+        "duration_ms": "639.6",
+        "level": "INFO",
+        "method": "GET",
+        "msg": "request",
+        "path": "/api/orders",
+        "project": "lab14",
+        "request_id": "997234659a2a46bb",
+        "service": "lab14-app",
+        "service_name": "lab14-app",
+        "status": "200",
+        "ts": "2026-12-03T18:51:51.209+00:00"
+      },
+      "values": [
+        [
+          "1796323911210000202",
+          "639.6ms /api/orders 997234659a2a46bb"
+        ]
+      ]
+    },
+    {
+      "stream": {
+        "detected_level": "info",
+        "duration_ms": "640.8",
+        "level": "INFO",
+        "method": "GET",
+        "msg": "request",
+        "path": "/api/orders",
+        "project": "lab14",
+        "request_id": "484d4d9c0a4b48ab",
+        "service": "lab14-app",
+        "service_name": "lab14-app",
+        "status": "200",
+        "ts": "2026-12-03T18:52:06.026+00:00"
+      },
+      "values": [
+        [
+          "1796323926027361175",
+          "640.8ms /api/orders 484d4d9c0a4b48ab"
+        ]
+      ]
+    },
+    {
+      "stream": {
+        "detected_level": "info",
+        "duration_ms": "642.4",
+        "level": "INFO",
+        "method": "GET",
+        "msg": "request",
+        "path": "/api/orders",
+        "project": "lab14",
+        "request_id": "4b087e5b1aed4e36",
+        "service": "lab14-app",
+        "service_name": "lab14-app",
+        "status": "200",
+        "ts": "2026-12-03T18:51:54.332+00:00"
+      },
+      "values": [
+        [
+          "1796323914333830539",
+          "642.4ms /api/orders 4b087e5b1aed4e36"
+        ]
+      ]
+    },
+    {
+      "stream": {
+        "detected_level": "info",
+        "duration_ms": "643.2",
+        "level": "INFO",
+        "method": "GET",
+        "msg": "request",
+        "path": "/api/orders",
+        "project": "lab14",
+        "request_id": "0c2e1b3455134ad3",
+        "service": "lab14-app",
+        "service_name": "lab14-app",
+        "status": "200",
+        "ts": "2026-12-03T18:51:59.032+00:00"
+      },
+      "values": [
+        [
+          "1796323919033079057",
+          "643.2ms /api/orders 0c2e1b3455134ad3"
+        ]
+      ]
+    },
+    {
+      "stream": {
+        "detected_level": "info",
+        "duration_ms": "644.5",
+        "level": "INFO",
+        "method": "GET",
+        "msg": "request",
+        "path": "/api/orders",
+        "project": "lab14",
+        "request_id": "df6d9dd5fc914ef7",
+        "service": "lab14-app",
+        "service_name": "lab14-app",
+        "status": "200",
+        "ts": "2026-12-03T18:51:55.117+00:00"
+      },
+      "values": [
+        [
+          "1796323915117907450",
+          "644.5ms /api/orders df6d9dd5fc914ef7"
+        ]
+      ]
+    },
+    {
+      "stream": {
+        "detected_level": "info",
+        "duration_ms": "645.9",
+        "level": "INFO",
+        "method": "GET",
+        "msg": "request",
+        "path": "/api/orders",
+        "project": "lab14",
+        "request_id": "1d0a85099e6946d7",
+        "service": "lab14-app",
+        "service_name": "lab14-app",
+        "status": "200",
+        "ts": "2026-12-03T18:51:53.552+00:00"
+      },
+      "values": [
+        [
+          "1796323913553410403",
+          "645.9ms /api/orders 1d0a85099e6946d7"
+        ]
+      ]
+    },
+    {
+      "stream": {
+        "detected_level": "info",
+        "duration_ms": "647.2",
+        "level": "INFO",
+        "method": "GET",
+        "msg": "request",
+        "path": "/api/orders",
+        "project": "lab14",
+        "request_id": "e5e766580e684de4",
+        "service": "lab14-app",
+        "service_name": "lab14-app",
+        "status": "200",
+        "ts": "2026-12-03T18:51:52.772+00:00"
+      },
+      "values": [
+        [
+          "1796323912772419534",
+          "647.2ms /api/orders e5e766580e684de4"
+        ]
+      ]
+    },
+    {
+      "stream": {
+        "detected_level": "info",
+        "duration_ms": "648.0",
+        "level": "INFO",
+        "method": "GET",
+        "msg": "request",
+        "path": "/api/orders",
+        "project": "lab14",
+        "request_id": "109a91bd17204581",
+        "service": "lab14-app",
+        "service_name": "lab14-app",
+        "status": "200",
+        "ts": "2026-12-03T18:52:05.246+00:00"
+      },
+      "values": [
+        [
+          "1796323925246699082",
+          "648.0ms /api/orders 109a91bd17204581"
+        ]
+      ]
+    },
+    {
+      "stream": {
+        "detected_level": "info",
+        "duration_ms": "649.7",
+        "level": "INFO",
+        "method": "GET",
+        "msg": "request",
+        "path": "/api/orders",
+        "project": "lab14",
+        "request_id": "71906e04e60e4dfa",
+        "service": "lab14-app",
+        "service_name": "lab14-app",
+        "status": "200",
+        "ts": "2026-12-03T18:52:00.586+00:00"
+      },
+      "values": [
+        [
+          "1796323920586557090",
+          "649.7ms /api/orders 71906e04e60e4dfa"
+        ]
+      ]
+    },
+    {
+      "stream": {
+        "detected_level": "info",
+        "duration_ms": "651.1",
+        "level": "INFO",
+        "method": "GET",
+        "msg": "request",
+        "path": "/api/orders",
+        "project": "lab14",
+        "request_id": "7c4b405697af4064",
+        "service": "lab14-app",
+        "service_name": "lab14-app",
+        "status": "200",
+        "ts": "2026-12-03T18:51:50.434+00:00"
+      },
+      "values": [
+        [
+          "1796323910435198338",
+          "651.1ms /api/orders 7c4b405697af4064"
+        ]
+      ]
+    },
+    {
+      "stream": {
+        "detected_level": "info",
+        "duration_ms": "651.5",
+        "level": "INFO",
+        "method": "GET",
+        "msg": "request",
+        "path": "/api/orders",
+        "project": "lab14",
+        "request_id": "e411c1744fbc4fe4",
+        "service": "lab14-app",
+        "service_name": "lab14-app",
+        "status": "200",
+        "ts": "2026-12-03T18:51:58.250+00:00"
+      },
+      "values": [
+        [
+          "1796323918250997211",
+          "651.5ms /api/orders e411c1744fbc4fe4"
+        ]
+      ]
+    },
+    {
+      "stream": {
+        "detected_level": "info",
+        "duration_ms": "654.0",
+        "level": "INFO",
+        "method": "GET",
+        "msg": "request",
+        "path": "/api/orders",
+        "project": "lab14",
+        "request_id": "3296a93706e94596",
+        "service": "lab14-app",
+        "service_name": "lab14-app",
+        "status": "200",
+        "ts": "2026-12-03T18:51:55.904+00:00"
+      },
+      "values": [
+        [
+          "1796323915905601290",
+          "654.0ms /api/orders 3296a93706e94596"
+        ]
+      ]
+    },
+    {
+      "stream": {
+        "detected_level": "info",
+        "duration_ms": "654.5",
+        "level": "INFO",
+        "method": "GET",
+        "msg": "request",
+        "path": "/api/orders",
+        "project": "lab14",
+        "request_id": "051d7023009c49c7",
+        "service": "lab14-app",
+        "service_name": "lab14-app",
+        "status": "200",
+        "ts": "2026-12-03T18:51:51.991+00:00"
+      },
+      "values": [
+        [
+          "1796323911992112674",
+          "654.5ms /api/orders 051d7023009c49c7"
+        ]
+      ]
+    },
+    {
+      "stream": {
+        "detected_level": "info",
+        "duration_ms": "658.6",
+        "level": "INFO",
+        "method": "GET",
+        "msg": "request",
+        "path": "/api/orders",
+        "project": "lab14",
+        "request_id": "b7fd6fa95aa642da",
+        "service": "lab14-app",
+        "service_name": "lab14-app",
+        "status": "200",
+        "ts": "2026-12-03T18:52:04.445+00:00"
+      },
+      "values": [
+        [
+          "1796323924445843141",
+          "658.6ms /api/orders b7fd6fa95aa642da"
+        ]
+      ]
+    },
+    {
+      "stream": {
+        "detected_level": "info",
+        "duration_ms": "659.4",
+        "level": "INFO",
+        "method": "GET",
+        "msg": "request",
+        "path": "/api/orders",
+        "project": "lab14",
+        "request_id": "26bc5de0e2464d95",
+        "service": "lab14-app",
+        "service_name": "lab14-app",
+        "status": "200",
+        "ts": "2026-12-03T18:52:07.623+00:00"
+      },
+      "values": [
+        [
+          "1796323927623852259",
+          "659.4ms /api/orders 26bc5de0e2464d95"
+        ]
+      ]
+    },
+    {
+      "stream": {
+        "detected_level": "info",
+        "duration_ms": "659.7",
+        "level": "INFO",
+        "method": "GET",
+        "msg": "request",
+        "path": "/api/orders",
+        "project": "lab14",
+        "request_id": "044317a73a5e4126",
+        "service": "lab14-app",
+        "service_name": "lab14-app",
+        "status": "200",
+        "ts": "2026-12-03T18:52:01.375+00:00"
+      },
+      "values": [
+        [
+          "1796323921375818249",
+          "659.7ms /api/orders 044317a73a5e4126"
+        ]
+      ]
+    }
+  ],
+  "sum by (status) (count_over_time({service=\"lab14-app\"} | json [5m]))": [
+    {
+      "metric": {},
+      "values": [
+        [
+          1796323698,
+          "2"
+        ],
+        [
+          1796323699,
+          "4"
+        ],
+        [
+          1796323700,
+          "4"
+        ],
+        [
+          1796323701,
+          "4"
+        ],
+        [
+          1796323702,
+          "4"
+        ],
+        [
+          1796323703,
+          "8"
+        ],
+        [
+          1796323704,
+          "8"
+        ],
+        [
+          1796323705,
+          "8"
+        ],
+        [
+          1796323706,
+          "8"
+        ],
+        [
+          1796323707,
+          "8"
+        ],
+        [
+          1796323708,
+          "8"
+        ],
+        [
+          1796323709,
+          "10"
+        ],
+        [
+          1796323710,
+          "12"
+        ],
+        [
+          1796323711,
+          "12"
+        ],
+        [
+          1796323712,
+          "14"
+        ],
+        [
+          1796323713,
+          "16"
+        ],
+        [
+          1796323714,
+          "16"
+        ],
+        [
+          1796323715,
+          "18"
+        ],
+        [
+          1796323716,
+          "20"
+        ],
+        [
+          1796323717,
+          "22"
+        ],
+        [
+          1796323718,
+          "22"
+        ],
+        [
+          1796323719,
+          "26"
+        ],
+        [
+          1796323720,
+          "28"
+        ],
+        [
+          1796323721,
+          "28"
+        ],
+        [
+          1796323722,
+          "28"
+        ],
+        [
+          1796323723,
+          "28"
+        ],
+        [
+          1796323724,
+          "28"
+        ],
+        [
+          1796323725,
+          "28"
+        ],
+        [
+          1796323726,
+          "28"
+        ],
+        [
+          1796323727,
+          "34"
+        ],
+        [
+          1796323728,
+          "34"
+        ],
+        [
+          1796323729,
+          "36"
+        ],
+        [
+          1796323730,
+          "36"
+        ],
+        [
+          1796323731,
+          "36"
+        ],
+        [
+          1796323732,
+          "38"
+        ],
+        [
+          1796323733,
+          "40"
+        ],
+        [
+          1796323734,
+          "40"
+        ],
+        [
+          1796323735,
+          "44"
+        ],
+        [
+          1796323736,
+          "46"
+        ],
+        [
+          1796323737,
+          "48"
+        ],
+        [
+          1796323738,
+          "50"
+        ],
+        [
+          1796323739,
+          "50"
+        ],
+        [
+          1796323740,
+          "54"
+        ],
+        [
+          1796323741,
+          "56"
+        ],
+        [
+          1796323742,
+          "56"
+        ],
+        [
+          1796323743,
+          "58"
+        ],
+        [
+          1796323744,
+          "60"
+        ],
+        [
+          1796323745,
+          "60"
+        ],
+        [
+          1796323746,
+          "62"
+        ],
+        [
+          1796323747,
+          "62"
+        ],
+        [
+          1796323748,
+          "62"
+        ],
+        [
+          1796323749,
+          "64"
+        ],
+        [
+          1796323750,
+          "66"
+        ],
+        [
+          1796323751,
+          "66"
+        ],
+        [
+          1796323752,
+          "66"
+        ],
+        [
+          1796323753,
+          "66"
+        ],
+        [
+          1796323754,
+          "66"
+        ],
+        [
+          1796323755,
+          "66"
+        ],
+        [
+          1796323756,
+          "66"
+        ],
+        [
+          1796323757,
+          "66"
+        ],
+        [
+          1796323758,
+          "66"
+        ],
+        [
+          1796323759,
+          "68"
+        ],
+        [
+          1796323760,
+          "68"
+        ],
+        [
+          1796323761,
+          "70"
+        ],
+        [
+          1796323762,
+          "70"
+        ],
+        [
+          1796323763,
+          "70"
+        ],
+        [
+          1796323764,
+          "70"
+        ],
+        [
+          1796323765,
+          "70"
+        ],
+        [
+          1796323766,
+          "70"
+        ],
+        [
+          1796323767,
+          "70"
+        ],
+        [
+          1796323768,
+          "70"
+        ],
+        [
+          1796323769,
+          "70"
+        ],
+        [
+          1796323770,
+          "72"
+        ],
+        [
+          1796323771,
+          "72"
+        ],
+        [
+          1796323772,
+          "72"
+        ],
+        [
+          1796323773,
+          "74"
+        ],
+        [
+          1796323774,
+          "76"
+        ],
+        [
+          1796323775,
+          "76"
+        ],
+        [
+          1796323776,
+          "76"
+        ],
+        [
+          1796323777,
+          "76"
+        ],
+        [
+          1796323778,
+          "76"
+        ],
+        [
+          1796323779,
+          "76"
+        ],
+        [
+          1796323780,
+          "76"
+        ],
+        [
+          1796323781,
+          "76"
+        ],
+        [
+          1796323782,
+          "78"
+        ],
+        [
+          1796323783,
+          "80"
+        ],
+        [
+          1796323784,
+          "80"
+        ],
+        [
+          1796323785,
+          "80"
+        ],
+        [
+          1796323786,
+          "82"
+        ],
+        [
+          1796323787,
+          "82"
+        ],
+        [
+          1796323788,
+          "82"
+        ],
+        [
+          1796323789,
+          "82"
+        ],
+        [
+          1796323790,
+          "82"
+        ],
+        [
+          1796323791,
+          "82"
+        ],
+        [
+          1796323792,
+          "82"
+        ],
+        [
+          1796323793,
+          "82"
+        ],
+        [
+          1796323794,
+          "82"
+        ],
+        [
+          1796323795,
+          "82"
+        ],
+        [
+          1796323796,
+          "82"
+        ],
+        [
+          1796323797,
+          "82"
+        ],
+        [
+          1796323798,
+          "82"
+        ],
+        [
+          1796323799,
+          "82"
+        ],
+        [
+          1796323800,
+          "82"
+        ],
+        [
+          1796323801,
+          "82"
+        ],
+        [
+          1796323802,
+          "82"
+        ],
+        [
+          1796323803,
+          "82"
+        ],
+        [
+          1796323804,
+          "82"
+        ],
+        [
+          1796323805,
+          "82"
+        ],
+        [
+          1796323806,
+          "82"
+        ],
+        [
+          1796323807,
+          "82"
+        ],
+        [
+          1796323808,
+          "82"
+        ],
+        [
+          1796323809,
+          "82"
+        ],
+        [
+          1796323810,
+          "82"
+        ],
+        [
+          1796323811,
+          "82"
+        ],
+        [
+          1796323812,
+          "82"
+        ],
+        [
+          1796323813,
+          "82"
+        ],
+        [
+          1796323814,
+          "82"
+        ],
+        [
+          1796323815,
+          "82"
+        ],
+        [
+          1796323816,
+          "82"
+        ],
+        [
+          1796323817,
+          "82"
+        ],
+        [
+          1796323818,
+          "82"
+        ],
+        [
+          1796323819,
+          "82"
+        ],
+        [
+          1796323820,
+          "82"
+        ],
+        [
+          1796323821,
+          "82"
+        ],
+        [
+          1796323822,
+          "82"
+        ],
+        [
+          1796323823,
+          "82"
+        ],
+        [
+          1796323824,
+          "82"
+        ],
+        [
+          1796323825,
+          "82"
+        ],
+        [
+          1796323826,
+          "82"
+        ],
+        [
+          1796323827,
+          "82"
+        ],
+        [
+          1796323828,
+          "82"
+        ],
+        [
+          1796323829,
+          "82"
+        ],
+        [
+          1796323830,
+          "82"
+        ],
+        [
+          1796323831,
+          "82"
+        ],
+        [
+          1796323832,
+          "82"
+        ],
+        [
+          1796323833,
+          "82"
+        ],
+        [
+          1796323834,
+          "82"
+        ],
+        [
+          1796323835,
+          "82"
+        ],
+        [
+          1796323836,
+          "82"
+        ],
+        [
+          1796323837,
+          "82"
+        ],
+        [
+          1796323838,
+          "82"
+        ],
+        [
+          1796323839,
+          "82"
+        ],
+        [
+          1796323840,
+          "84"
+        ],
+        [
+          1796323841,
+          "84"
+        ],
+        [
+          1796323842,
+          "84"
+        ],
+        [
+          1796323843,
+          "84"
+        ],
+        [
+          1796323844,
+          "84"
+        ],
+        [
+          1796323845,
+          "84"
+        ],
+        [
+          1796323846,
+          "84"
+        ],
+        [
+          1796323847,
+          "84"
+        ],
+        [
+          1796323848,
+          "84"
+        ],
+        [
+          1796323849,
+          "84"
+        ],
+        [
+          1796323850,
+          "84"
+        ],
+        [
+          1796323851,
+          "84"
+        ],
+        [
+          1796323852,
+          "84"
+        ],
+        [
+          1796323853,
+          "84"
+        ],
+        [
+          1796323854,
+          "84"
+        ],
+        [
+          1796323855,
+          "84"
+        ],
+        [
+          1796323856,
+          "84"
+        ],
+        [
+          1796323857,
+          "84"
+        ],
+        [
+          1796323858,
+          "84"
+        ],
+        [
+          1796323859,
+          "84"
+        ],
+        [
+          1796323860,
+          "84"
+        ],
+        [
+          1796323861,
+          "84"
+        ],
+        [
+          1796323862,
+          "84"
+        ],
+        [
+          1796323863,
+          "84"
+        ],
+        [
+          1796323864,
+          "84"
+        ],
+        [
+          1796323865,
+          "84"
+        ],
+        [
+          1796323866,
+          "84"
+        ],
+        [
+          1796323867,
+          "84"
+        ],
+        [
+          1796323868,
+          "84"
+        ],
+        [
+          1796323869,
+          "84"
+        ],
+        [
+          1796323870,
+          "84"
+        ],
+        [
+          1796323871,
+          "84"
+        ],
+        [
+          1796323872,
+          "84"
+        ],
+        [
+          1796323873,
+          "84"
+        ],
+        [
+          1796323874,
+          "84"
+        ],
+        [
+          1796323875,
+          "84"
+        ],
+        [
+          1796323876,
+          "84"
+        ],
+        [
+          1796323877,
+          "84"
+        ],
+        [
+          1796323878,
+          "84"
+        ],
+        [
+          1796323879,
+          "84"
+        ],
+        [
+          1796323880,
+          "84"
+        ],
+        [
+          1796323881,
+          "84"
+        ],
+        [
+          1796323882,
+          "84"
+        ],
+        [
+          1796323883,
+          "84"
+        ],
+        [
+          1796323884,
+          "84"
+        ],
+        [
+          1796323885,
+          "84"
+        ],
+        [
+          1796323886,
+          "84"
+        ],
+        [
+          1796323887,
+          "84"
+        ],
+        [
+          1796323888,
+          "84"
+        ],
+        [
+          1796323889,
+          "84"
+        ],
+        [
+          1796323890,
+          "84"
+        ],
+        [
+          1796323891,
+          "84"
+        ],
+        [
+          1796323892,
+          "84"
+        ],
+        [
+          1796323893,
+          "84"
+        ],
+        [
+          1796323894,
+          "84"
+        ],
+        [
+          1796323895,
+          "84"
+        ],
+        [
+          1796323896,
+          "84"
+        ],
+        [
+          1796323897,
+          "84"
+        ],
+        [
+          1796323898,
+          "84"
+        ],
+        [
+          1796323899,
+          "84"
+        ],
+        [
+          1796323900,
+          "84"
+        ],
+        [
+          1796323901,
+          "84"
+        ],
+        [
+          1796323902,
+          "84"
+        ],
+        [
+          1796323903,
+          "84"
+        ],
+        [
+          1796323904,
+          "84"
+        ],
+        [
+          1796323905,
+          "84"
+        ],
+        [
+          1796323906,
+          "84"
+        ],
+        [
+          1796323907,
+          "84"
+        ],
+        [
+          1796323908,
+          "84"
+        ],
+        [
+          1796323909,
+          "84"
+        ],
+        [
+          1796323910,
+          "84"
+        ],
+        [
+          1796323911,
+          "84"
+        ],
+        [
+          1796323912,
+          "84"
+        ],
+        [
+          1796323913,
+          "84"
+        ],
+        [
+          1796323914,
+          "84"
+        ],
+        [
+          1796323915,
+          "84"
+        ],
+        [
+          1796323916,
+          "84"
+        ],
+        [
+          1796323917,
+          "84"
+        ],
+        [
+          1796323918,
+          "84"
+        ],
+        [
+          1796323919,
+          "84"
+        ],
+        [
+          1796323920,
+          "84"
+        ],
+        [
+          1796323921,
+          "84"
+        ],
+        [
+          1796323922,
+          "84"
+        ],
+        [
+          1796323923,
+          "84"
+        ],
+        [
+          1796323924,
+          "84"
+        ],
+        [
+          1796323925,
+          "84"
+        ],
+        [
+          1796323926,
+          "84"
+        ],
+        [
+          1796323927,
+          "84"
+        ],
+        [
+          1796323928,
+          "86"
+        ]
+      ]
+    },
+    {
+      "metric": {
+        "status": "200"
+      },
+      "values": [
+        [
+          1796323689,
+          "8"
+        ],
+        [
+          1796323690,
+          "18"
+        ],
+        [
+          1796323691,
+          "28"
+        ],
+        [
+          1796323692,
+          "38"
+        ],
+        [
+          1796323693,
+          "46"
+        ],
+        [
+          1796323694,
+          "56"
+        ],
+        [
+          1796323695,
+          "66"
+        ],
+        [
+          1796323696,
+          "78"
+        ],
+        [
+          1796323697,
+          "88"
+        ],
+        [
+          1796323698,
+          "100"
+        ],
+        [
+          1796323699,
+          "112"
+        ],
+        [
+          1796323700,
+          "122"
+        ],
+        [
+          1796323701,
+          "132"
+        ],
+        [
+          1796323702,
+          "144"
+        ],
+        [
+          1796323703,
+          "150"
+        ],
+        [
+          1796323704,
+          "164"
+        ],
+        [
+          1796323705,
+          "174"
+        ],
+        [
+          1796323706,
+          "186"
+        ],
+        [
+          1796323707,
+          "196"
+        ],
+        [
+          1796323708,
+          "208"
+        ],
+        [
+          1796323709,
+          "218"
+        ],
+        [
+          1796323710,
+          "228"
+        ],
+        [
+          1796323711,
+          "240"
+        ],
+        [
+          1796323712,
+          "248"
+        ],
+        [
+          1796323713,
+          "258"
+        ],
+        [
+          1796323714,
+          "270"
+        ],
+        [
+          1796323715,
+          "280"
+        ],
+        [
+          1796323716,
+          "290"
+        ],
+        [
+          1796323717,
+          "300"
+        ],
+        [
+          1796323718,
+          "310"
+        ],
+        [
+          1796323719,
+          "318"
+        ],
+        [
+          1796323720,
+          "326"
+        ],
+        [
+          1796323721,
+          "338"
+        ],
+        [
+          1796323722,
+          "348"
+        ],
+        [
+          1796323723,
+          "360"
+        ],
+        [
+          1796323724,
+          "372"
+        ],
+        [
+          1796323725,
+          "384"
+        ],
+        [
+          1796323726,
+          "396"
+        ],
+        [
+          1796323727,
+          "402"
+        ],
+        [
+          1796323728,
+          "414"
+        ],
+        [
+          1796323729,
+          "422"
+        ],
+        [
+          1796323730,
+          "434"
+        ],
+        [
+          1796323731,
+          "446"
+        ],
+        [
+          1796323732,
+          "456"
+        ],
+        [
+          1796323733,
+          "464"
+        ],
+        [
+          1796323734,
+          "476"
+        ],
+        [
+          1796323735,
+          "484"
+        ],
+        [
+          1796323736,
+          "494"
+        ],
+        [
+          1796323737,
+          "504"
+        ],
+        [
+          1796323738,
+          "514"
+        ],
+        [
+          1796323739,
+          "524"
+        ],
+        [
+          1796323740,
+          "532"
+        ],
+        [
+          1796323741,
+          "542"
+        ],
+        [
+          1796323742,
+          "552"
+        ],
+        [
+          1796323743,
+          "562"
+        ],
+        [
+          1796323744,
+          "572"
+        ],
+        [
+          1796323745,
+          "584"
+        ],
+        [
+          1796323746,
+          "592"
+        ],
+        [
+          1796323747,
+          "604"
+        ],
+        [
+          1796323748,
+          "616"
+        ],
+        [
+          1796323749,
+          "626"
+        ],
+        [
+          1796323750,
+          "632"
+        ],
+        [
+          1796323751,
+          "644"
+        ],
+        [
+          1796323752,
+          "656"
+        ],
+        [
+          1796323753,
+          "668"
+        ],
+        [
+          1796323754,
+          "678"
+        ],
+        [
+          1796323755,
+          "690"
+        ],
+        [
+          1796323756,
+          "702"
+        ],
+        [
+          1796323757,
+          "712"
+        ],
+        [
+          1796323758,
+          "726"
+        ],
+        [
+          1796323759,
+          "736"
+        ],
+        [
+          1796323760,
+          "746"
+        ],
+        [
+          1796323761,
+          "758"
+        ],
+        [
+          1796323762,
+          "770"
+        ],
+        [
+          1796323763,
+          "780"
+        ],
+        [
+          1796323764,
+          "792"
+        ],
+        [
+          1796323765,
+          "804"
+        ],
+        [
+          1796323766,
+          "816"
+        ],
+        [
+          1796323767,
+          "828"
+        ],
+        [
+          1796323768,
+          "840"
+        ],
+        [
+          1796323769,
+          "852"
+        ],
+        [
+          1796323770,
+          "860"
+        ],
+        [
+          1796323771,
+          "870"
+        ],
+        [
+          1796323772,
+          "882"
+        ],
+        [
+          1796323773,
+          "892"
+        ],
+        [
+          1796323774,
+          "902"
+        ],
+        [
+          1796323775,
+          "912"
+        ],
+        [
+          1796323776,
+          "924"
+        ],
+        [
+          1796323777,
+          "936"
+        ],
+        [
+          1796323778,
+          "948"
+        ],
+        [
+          1796323779,
+          "958"
+        ],
+        [
+          1796323780,
+          "970"
+        ],
+        [
+          1796323781,
+          "980"
+        ],
+        [
+          1796323782,
+          "990"
+        ],
+        [
+          1796323783,
+          "998"
+        ],
+        [
+          1796323784,
+          "1010"
+        ],
+        [
+          1796323785,
+          "1022"
+        ],
+        [
+          1796323786,
+          "1038"
+        ],
+        [
+          1796323787,
+          "1050"
+        ],
+        [
+          1796323788,
+          "1062"
+        ],
+        [
+          1796323789,
+          "1074"
+        ],
+        [
+          1796323790,
+          "1086"
+        ],
+        [
+          1796323791,
+          "1098"
+        ],
+        [
+          1796323792,
+          "1110"
+        ],
+        [
+          1796323793,
+          "1120"
+        ],
+        [
+          1796323794,
+          "1132"
+        ],
+        [
+          1796323795,
+          "1142"
+        ],
+        [
+          1796323796,
+          "1154"
+        ],
+        [
+          1796323797,
+          "1166"
+        ],
+        [
+          1796323798,
+          "1178"
+        ],
+        [
+          1796323799,
+          "1190"
+        ],
+        [
+          1796323800,
+          "1202"
+        ],
+        [
+          1796323801,
+          "1212"
+        ],
+        [
+          1796323802,
+          "1224"
+        ],
+        [
+          1796323803,
+          "1236"
+        ],
+        [
+          1796323804,
+          "1246"
+        ],
+        [
+          1796323805,
+          "1258"
+        ],
+        [
+          1796323806,
+          "1270"
+        ],
+        [
+          1796323807,
+          "1280"
+        ],
+        [
+          1796323808,
+          "1292"
+        ],
+        [
+          1796323809,
+          "1302"
+        ],
+        [
+          1796323810,
+          "1314"
+        ],
+        [
+          1796323811,
+          "1324"
+        ],
+        [
+          1796323812,
+          "1336"
+        ],
+        [
+          1796323813,
+          "1346"
+        ],
+        [
+          1796323814,
+          "1358"
+        ],
+        [
+          1796323815,
+          "1368"
+        ],
+        [
+          1796323816,
+          "1380"
+        ],
+        [
+          1796323817,
+          "1390"
+        ],
+        [
+          1796323818,
+          "1402"
+        ],
+        [
+          1796323819,
+          "1414"
+        ],
+        [
+          1796323820,
+          "1426"
+        ],
+        [
+          1796323821,
+          "1438"
+        ],
+        [
+          1796323822,
+          "1448"
+        ],
+        [
+          1796323823,
+          "1460"
+        ],
+        [
+          1796323824,
+          "1472"
+        ],
+        [
+          1796323825,
+          "1484"
+        ],
+        [
+          1796323826,
+          "1496"
+        ],
+        [
+          1796323827,
+          "1506"
+        ],
+        [
+          1796323828,
+          "1518"
+        ],
+        [
+          1796323829,
+          "1530"
+        ],
+        [
+          1796323830,
+          "1540"
+        ],
+        [
+          1796323831,
+          "1552"
+        ],
+        [
+          1796323832,
+          "1564"
+        ],
+        [
+          1796323833,
+          "1576"
+        ],
+        [
+          1796323834,
+          "1588"
+        ],
+        [
+          1796323835,
+          "1600"
+        ],
+        [
+          1796323836,
+          "1612"
+        ],
+        [
+          1796323837,
+          "1622"
+        ],
+        [
+          1796323838,
+          "1634"
+        ],
+        [
+          1796323839,
+          "1644"
+        ],
+        [
+          1796323840,
+          "1656"
+        ],
+        [
+          1796323841,
+          "1658"
+        ],
+        [
+          1796323842,
+          "1660"
+        ],
+        [
+          1796323843,
+          "1664"
+        ],
+        [
+          1796323844,
+          "1666"
+        ],
+        [
+          1796323845,
+          "1668"
+        ],
+        [
+          1796323846,
+          "1670"
+        ],
+        [
+          1796323847,
+          "1674"
+        ],
+        [
+          1796323848,
+          "1676"
+        ],
+        [
+          1796323849,
+          "1678"
+        ],
+        [
+          1796323850,
+          "1680"
+        ],
+        [
+          1796323851,
+          "1684"
+        ],
+        [
+          1796323852,
+          "1686"
+        ],
+        [
+          1796323853,
+          "1688"
+        ],
+        [
+          1796323854,
+          "1692"
+        ],
+        [
+          1796323855,
+          "1694"
+        ],
+        [
+          1796323856,
+          "1696"
+        ],
+        [
+          1796323857,
+          "1698"
+        ],
+        [
+          1796323858,
+          "1702"
+        ],
+        [
+          1796323859,
+          "1704"
+        ],
+        [
+          1796323860,
+          "1706"
+        ],
+        [
+          1796323861,
+          "1710"
+        ],
+        [
+          1796323862,
+          "1712"
+        ],
+        [
+          1796323863,
+          "1714"
+        ],
+        [
+          1796323864,
+          "1716"
+        ],
+        [
+          1796323865,
+          "1720"
+        ],
+        [
+          1796323866,
+          "1722"
+        ],
+        [
+          1796323867,
+          "1724"
+        ],
+        [
+          1796323868,
+          "1726"
+        ],
+        [
+          1796323869,
+          "1730"
+        ],
+        [
+          1796323870,
+          "1732"
+        ],
+        [
+          1796323871,
+          "1734"
+        ],
+        [
+          1796323872,
+          "1738"
+        ],
+        [
+          1796323873,
+          "1740"
+        ],
+        [
+          1796323874,
+          "1742"
+        ],
+        [
+          1796323875,
+          "1744"
+        ],
+        [
+          1796323876,
+          "1748"
+        ],
+        [
+          1796323877,
+          "1750"
+        ],
+        [
+          1796323878,
+          "1752"
+        ],
+        [
+          1796323879,
+          "1756"
+        ],
+        [
+          1796323880,
+          "1758"
+        ],
+        [
+          1796323881,
+          "1760"
+        ],
+        [
+          1796323882,
+          "1764"
+        ],
+        [
+          1796323883,
+          "1766"
+        ],
+        [
+          1796323884,
+          "1768"
+        ],
+        [
+          1796323885,
+          "1770"
+        ],
+        [
+          1796323886,
+          "1774"
+        ],
+        [
+          1796323887,
+          "1776"
+        ],
+        [
+          1796323888,
+          "1778"
+        ],
+        [
+          1796323889,
+          "1782"
+        ],
+        [
+          1796323890,
+          "1784"
+        ],
+        [
+          1796323891,
+          "1786"
+        ],
+        [
+          1796323892,
+          "1790"
+        ],
+        [
+          1796323893,
+          "1792"
+        ],
+        [
+          1796323894,
+          "1794"
+        ],
+        [
+          1796323895,
+          "1796"
+        ],
+        [
+          1796323896,
+          "1800"
+        ],
+        [
+          1796323897,
+          "1802"
+        ],
+        [
+          1796323898,
+          "1804"
+        ],
+        [
+          1796323899,
+          "1808"
+        ],
+        [
+          1796323900,
+          "1810"
+        ],
+        [
+          1796323901,
+          "1812"
+        ],
+        [
+          1796323902,
+          "1816"
+        ],
+        [
+          1796323903,
+          "1818"
+        ],
+        [
+          1796323904,
+          "1820"
+        ],
+        [
+          1796323905,
+          "1822"
+        ],
+        [
+          1796323906,
+          "1826"
+        ],
+        [
+          1796323907,
+          "1828"
+        ],
+        [
+          1796323908,
+          "1830"
+        ],
+        [
+          1796323909,
+          "1834"
+        ],
+        [
+          1796323910,
+          "1836"
+        ],
+        [
+          1796323911,
+          "1838"
+        ],
+        [
+          1796323912,
+          "1842"
+        ],
+        [
+          1796323913,
+          "1844"
+        ],
+        [
+          1796323914,
+          "1846"
+        ],
+        [
+          1796323915,
+          "1848"
+        ],
+        [
+          1796323916,
+          "1852"
+        ],
+        [
+          1796323917,
+          "1854"
+        ],
+        [
+          1796323918,
+          "1856"
+        ],
+        [
+          1796323919,
+          "1858"
+        ],
+        [
+          1796323920,
+          "1862"
+        ],
+        [
+          1796323921,
+          "1864"
+        ],
+        [
+          1796323922,
+          "1866"
+        ],
+        [
+          1796323923,
+          "1870"
+        ],
+        [
+          1796323924,
+          "1872"
+        ],
+        [
+          1796323925,
+          "1874"
+        ],
+        [
+          1796323926,
+          "1876"
+        ],
+        [
+          1796323927,
+          "1880"
+        ],
+        [
+          1796323928,
+          "1888"
+        ]
+      ]
+    },
+    {
+      "metric": {
+        "status": "503"
+      },
+      "values": [
+        [
+          1796323699,
+          "2"
+        ],
+        [
+          1796323700,
+          "2"
+        ],
+        [
+          1796323701,
+          "2"
+        ],
+        [
+          1796323702,
+          "2"
+        ],
+        [
+          1796323703,
+          "6"
+        ],
+        [
+          1796323704,
+          "6"
+        ],
+        [
+          1796323705,
+          "6"
+        ],
+        [
+          1796323706,
+          "6"
+        ],
+        [
+          1796323707,
+          "6"
+        ],
+        [
+          1796323708,
+          "6"
+        ],
+        [
+          1796323709,
+          "8"
+        ],
+        [
+          1796323710,
+          "10"
+        ],
+        [
+          1796323711,
+          "10"
+        ],
+        [
+          1796323712,
+          "12"
+        ],
+        [
+          1796323713,
+          "14"
+        ],
+        [
+          1796323714,
+          "14"
+        ],
+        [
+          1796323715,
+          "16"
+        ],
+        [
+          1796323716,
+          "18"
+        ],
+        [
+          1796323717,
+          "20"
+        ],
+        [
+          1796323718,
+          "20"
+        ],
+        [
+          1796323719,
+          "24"
+        ],
+        [
+          1796323720,
+          "26"
+        ],
+        [
+          1796323721,
+          "26"
+        ],
+        [
+          1796323722,
+          "26"
+        ],
+        [
+          1796323723,
+          "26"
+        ],
+        [
+          1796323724,
+          "26"
+        ],
+        [
+          1796323725,
+          "26"
+        ],
+        [
+          1796323726,
+          "26"
+        ],
+        [
+          1796323727,
+          "32"
+        ],
+        [
+          1796323728,
+          "32"
+        ],
+        [
+          1796323729,
+          "34"
+        ],
+        [
+          1796323730,
+          "34"
+        ],
+        [
+          1796323731,
+          "34"
+        ],
+        [
+          1796323732,
+          "36"
+        ],
+        [
+          1796323733,
+          "38"
+        ],
+        [
+          1796323734,
+          "38"
+        ],
+        [
+          1796323735,
+          "42"
+        ],
+        [
+          1796323736,
+          "44"
+        ],
+        [
+          1796323737,
+          "46"
+        ],
+        [
+          1796323738,
+          "48"
+        ],
+        [
+          1796323739,
+          "48"
+        ],
+        [
+          1796323740,
+          "52"
+        ],
+        [
+          1796323741,
+          "54"
+        ],
+        [
+          1796323742,
+          "54"
+        ],
+        [
+          1796323743,
+          "56"
+        ],
+        [
+          1796323744,
+          "58"
+        ],
+        [
+          1796323745,
+          "58"
+        ],
+        [
+          1796323746,
+          "60"
+        ],
+        [
+          1796323747,
+          "60"
+        ],
+        [
+          1796323748,
+          "60"
+        ],
+        [
+          1796323749,
+          "62"
+        ],
+        [
+          1796323750,
+          "64"
+        ],
+        [
+          1796323751,
+          "64"
+        ],
+        [
+          1796323752,
+          "64"
+        ],
+        [
+          1796323753,
+          "64"
+        ],
+        [
+          1796323754,
+          "64"
+        ],
+        [
+          1796323755,
+          "64"
+        ],
+        [
+          1796323756,
+          "64"
+        ],
+        [
+          1796323757,
+          "64"
+        ],
+        [
+          1796323758,
+          "64"
+        ],
+        [
+          1796323759,
+          "66"
+        ],
+        [
+          1796323760,
+          "66"
+        ],
+        [
+          1796323761,
+          "68"
+        ],
+        [
+          1796323762,
+          "68"
+        ],
+        [
+          1796323763,
+          "68"
+        ],
+        [
+          1796323764,
+          "68"
+        ],
+        [
+          1796323765,
+          "68"
+        ],
+        [
+          1796323766,
+          "68"
+        ],
+        [
+          1796323767,
+          "68"
+        ],
+        [
+          1796323768,
+          "68"
+        ],
+        [
+          1796323769,
+          "68"
+        ],
+        [
+          1796323770,
+          "70"
+        ],
+        [
+          1796323771,
+          "70"
+        ],
+        [
+          1796323772,
+          "70"
+        ],
+        [
+          1796323773,
+          "72"
+        ],
+        [
+          1796323774,
+          "74"
+        ],
+        [
+          1796323775,
+          "74"
+        ],
+        [
+          1796323776,
+          "74"
+        ],
+        [
+          1796323777,
+          "74"
+        ],
+        [
+          1796323778,
+          "74"
+        ],
+        [
+          1796323779,
+          "74"
+        ],
+        [
+          1796323780,
+          "74"
+        ],
+        [
+          1796323781,
+          "74"
+        ],
+        [
+          1796323782,
+          "76"
+        ],
+        [
+          1796323783,
+          "78"
+        ],
+        [
+          1796323784,
+          "78"
+        ],
+        [
+          1796323785,
+          "78"
+        ],
+        [
+          1796323786,
+          "78"
+        ],
+        [
+          1796323787,
+          "78"
+        ],
+        [
+          1796323788,
+          "78"
+        ],
+        [
+          1796323789,
+          "78"
+        ],
+        [
+          1796323790,
+          "78"
+        ],
+        [
+          1796323791,
+          "78"
+        ],
+        [
+          1796323792,
+          "78"
+        ],
+        [
+          1796323793,
+          "78"
+        ],
+        [
+          1796323794,
+          "78"
+        ],
+        [
+          1796323795,
+          "78"
+        ],
+        [
+          1796323796,
+          "78"
+        ],
+        [
+          1796323797,
+          "78"
+        ],
+        [
+          1796323798,
+          "78"
+        ],
+        [
+          1796323799,
+          "78"
+        ],
+        [
+          1796323800,
+          "78"
+        ],
+        [
+          1796323801,
+          "78"
+        ],
+        [
+          1796323802,
+          "78"
+        ],
+        [
+          1796323803,
+          "78"
+        ],
+        [
+          1796323804,
+          "78"
+        ],
+        [
+          1796323805,
+          "78"
+        ],
+        [
+          1796323806,
+          "78"
+        ],
+        [
+          1796323807,
+          "78"
+        ],
+        [
+          1796323808,
+          "78"
+        ],
+        [
+          1796323809,
+          "78"
+        ],
+        [
+          1796323810,
+          "78"
+        ],
+        [
+          1796323811,
+          "78"
+        ],
+        [
+          1796323812,
+          "78"
+        ],
+        [
+          1796323813,
+          "78"
+        ],
+        [
+          1796323814,
+          "78"
+        ],
+        [
+          1796323815,
+          "78"
+        ],
+        [
+          1796323816,
+          "78"
+        ],
+        [
+          1796323817,
+          "78"
+        ],
+        [
+          1796323818,
+          "78"
+        ],
+        [
+          1796323819,
+          "78"
+        ],
+        [
+          1796323820,
+          "78"
+        ],
+        [
+          1796323821,
+          "78"
+        ],
+        [
+          1796323822,
+          "78"
+        ],
+        [
+          1796323823,
+          "78"
+        ],
+        [
+          1796323824,
+          "78"
+        ],
+        [
+          1796323825,
+          "78"
+        ],
+        [
+          1796323826,
+          "78"
+        ],
+        [
+          1796323827,
+          "78"
+        ],
+        [
+          1796323828,
+          "78"
+        ],
+        [
+          1796323829,
+          "78"
+        ],
+        [
+          1796323830,
+          "78"
+        ],
+        [
+          1796323831,
+          "78"
+        ],
+        [
+          1796323832,
+          "78"
+        ],
+        [
+          1796323833,
+          "78"
+        ],
+        [
+          1796323834,
+          "78"
+        ],
+        [
+          1796323835,
+          "78"
+        ],
+        [
+          1796323836,
+          "78"
+        ],
+        [
+          1796323837,
+          "78"
+        ],
+        [
+          1796323838,
+          "78"
+        ],
+        [
+          1796323839,
+          "78"
+        ],
+        [
+          1796323840,
+          "78"
+        ],
+        [
+          1796323841,
+          "78"
+        ],
+        [
+          1796323842,
+          "78"
+        ],
+        [
+          1796323843,
+          "78"
+        ],
+        [
+          1796323844,
+          "78"
+        ],
+        [
+          1796323845,
+          "78"
+        ],
+        [
+          1796323846,
+          "78"
+        ],
+        [
+          1796323847,
+          "78"
+        ],
+        [
+          1796323848,
+          "78"
+        ],
+        [
+          1796323849,
+          "78"
+        ],
+        [
+          1796323850,
+          "78"
+        ],
+        [
+          1796323851,
+          "78"
+        ],
+        [
+          1796323852,
+          "78"
+        ],
+        [
+          1796323853,
+          "78"
+        ],
+        [
+          1796323854,
+          "78"
+        ],
+        [
+          1796323855,
+          "78"
+        ],
+        [
+          1796323856,
+          "78"
+        ],
+        [
+          1796323857,
+          "78"
+        ],
+        [
+          1796323858,
+          "78"
+        ],
+        [
+          1796323859,
+          "78"
+        ],
+        [
+          1796323860,
+          "78"
+        ],
+        [
+          1796323861,
+          "78"
+        ],
+        [
+          1796323862,
+          "78"
+        ],
+        [
+          1796323863,
+          "78"
+        ],
+        [
+          1796323864,
+          "78"
+        ],
+        [
+          1796323865,
+          "78"
+        ],
+        [
+          1796323866,
+          "78"
+        ],
+        [
+          1796323867,
+          "78"
+        ],
+        [
+          1796323868,
+          "78"
+        ],
+        [
+          1796323869,
+          "78"
+        ],
+        [
+          1796323870,
+          "78"
+        ],
+        [
+          1796323871,
+          "78"
+        ],
+        [
+          1796323872,
+          "78"
+        ],
+        [
+          1796323873,
+          "78"
+        ],
+        [
+          1796323874,
+          "78"
+        ],
+        [
+          1796323875,
+          "78"
+        ],
+        [
+          1796323876,
+          "78"
+        ],
+        [
+          1796323877,
+          "78"
+        ],
+        [
+          1796323878,
+          "78"
+        ],
+        [
+          1796323879,
+          "78"
+        ],
+        [
+          1796323880,
+          "78"
+        ],
+        [
+          1796323881,
+          "78"
+        ],
+        [
+          1796323882,
+          "78"
+        ],
+        [
+          1796323883,
+          "78"
+        ],
+        [
+          1796323884,
+          "78"
+        ],
+        [
+          1796323885,
+          "78"
+        ],
+        [
+          1796323886,
+          "78"
+        ],
+        [
+          1796323887,
+          "78"
+        ],
+        [
+          1796323888,
+          "78"
+        ],
+        [
+          1796323889,
+          "78"
+        ],
+        [
+          1796323890,
+          "78"
+        ],
+        [
+          1796323891,
+          "78"
+        ],
+        [
+          1796323892,
+          "78"
+        ],
+        [
+          1796323893,
+          "78"
+        ],
+        [
+          1796323894,
+          "78"
+        ],
+        [
+          1796323895,
+          "78"
+        ],
+        [
+          1796323896,
+          "78"
+        ],
+        [
+          1796323897,
+          "78"
+        ],
+        [
+          1796323898,
+          "78"
+        ],
+        [
+          1796323899,
+          "78"
+        ],
+        [
+          1796323900,
+          "78"
+        ],
+        [
+          1796323901,
+          "78"
+        ],
+        [
+          1796323902,
+          "78"
+        ],
+        [
+          1796323903,
+          "78"
+        ],
+        [
+          1796323904,
+          "78"
+        ],
+        [
+          1796323905,
+          "78"
+        ],
+        [
+          1796323906,
+          "78"
+        ],
+        [
+          1796323907,
+          "78"
+        ],
+        [
+          1796323908,
+          "78"
+        ],
+        [
+          1796323909,
+          "78"
+        ],
+        [
+          1796323910,
+          "78"
+        ],
+        [
+          1796323911,
+          "78"
+        ],
+        [
+          1796323912,
+          "78"
+        ],
+        [
+          1796323913,
+          "78"
+        ],
+        [
+          1796323914,
+          "78"
+        ],
+        [
+          1796323915,
+          "78"
+        ],
+        [
+          1796323916,
+          "78"
+        ],
+        [
+          1796323917,
+          "78"
+        ],
+        [
+          1796323918,
+          "78"
+        ],
+        [
+          1796323919,
+          "78"
+        ],
+        [
+          1796323920,
+          "78"
+        ],
+        [
+          1796323921,
+          "78"
+        ],
+        [
+          1796323922,
+          "78"
+        ],
+        [
+          1796323923,
+          "78"
+        ],
+        [
+          1796323924,
+          "78"
+        ],
+        [
+          1796323925,
+          "78"
+        ],
+        [
+          1796323926,
+          "78"
+        ],
+        [
+          1796323927,
+          "78"
+        ],
+        [
+          1796323928,
+          "78"
+        ]
+      ]
+    }
+  ],
+  "quantile_over_time(0.95, {service=\"lab14-app\"} | json | path=\"/api/orders\" | unwrap duration_ms [1m]) by (path)": [
+    {
+      "metric": {
+        "path": "/api/orders"
+      },
+      "values": [
+        [
+          1796323689,
+          "121.6"
+        ],
+        [
+          1796323690,
+          "121.6"
+        ],
+        [
+          1796323691,
+          "119.49999999999999"
+        ],
+        [
+          1796323692,
+          "116.49999999999999"
+        ],
+        [
+          1796323693,
+          "115.6"
+        ],
+        [
+          1796323694,
+          "115.6"
+        ],
+        [
+          1796323695,
+          "101.87499999999999"
+        ],
+        [
+          1796323696,
+          "68.93499999999953"
+        ],
+        [
+          1796323697,
+          "60.7"
+        ],
+        [
+          1796323698,
+          "60.7"
+        ],
+        [
+          1796323699,
+          "60.315"
+        ],
+        [
+          1796323700,
+          "60"
+        ],
+        [
+          1796323701,
+          "60"
+        ],
+        [
+          1796323702,
+          "59.97"
+        ],
+        [
+          1796323703,
+          "59.87"
+        ],
+        [
+          1796323704,
+          "59.8"
+        ],
+        [
+          1796323705,
+          "60"
+        ],
+        [
+          1796323706,
+          "60.32999999999999"
+        ],
+        [
+          1796323707,
+          "60.02999999999999"
+        ],
+        [
+          1796323708,
+          "60"
+        ],
+        [
+          1796323709,
+          "59.97"
+        ],
+        [
+          1796323710,
+          "59.849999999999994"
+        ],
+        [
+          1796323711,
+          "59.8"
+        ],
+        [
+          1796323712,
+          "59.8"
+        ],
+        [
+          1796323713,
+          "59.91"
+        ],
+        [
+          1796323714,
+          "59.8"
+        ],
+        [
+          1796323715,
+          "60"
+        ],
+        [
+          1796323716,
+          "59.95"
+        ],
+        [
+          1796323717,
+          "60"
+        ],
+        [
+          1796323718,
+          "60"
+        ],
+        [
+          1796323719,
+          "60"
+        ],
+        [
+          1796323720,
+          "59.91"
+        ],
+        [
+          1796323721,
+          "60"
+        ],
+        [
+          1796323722,
+          "60"
+        ],
+        [
+          1796323723,
+          "59.96999999999999"
+        ],
+        [
+          1796323724,
+          "59.849999999999994"
+        ],
+        [
+          1796323725,
+          "59.8"
+        ],
+        [
+          1796323726,
+          "59.8"
+        ],
+        [
+          1796323727,
+          "59.58"
+        ],
+        [
+          1796323728,
+          "59.39999999999999"
+        ],
+        [
+          1796323729,
+          "59.4"
+        ],
+        [
+          1796323730,
+          "59.4"
+        ],
+        [
+          1796323731,
+          "59.4"
+        ],
+        [
+          1796323732,
+          "59.39999999999999"
+        ],
+        [
+          1796323733,
+          "59.4"
+        ],
+        [
+          1796323734,
+          "59.235"
+        ],
+        [
+          1796323735,
+          "59.10000000000001"
+        ],
+        [
+          1796323736,
+          "59.1"
+        ],
+        [
+          1796323737,
+          "59.1"
+        ],
+        [
+          1796323738,
+          "59.1"
+        ],
+        [
+          1796323739,
+          "59.10000000000001"
+        ],
+        [
+          1796323740,
+          "59.1"
+        ],
+        [
+          1796323741,
+          "59.1"
+        ],
+        [
+          1796323742,
+          "59.2"
+        ],
+        [
+          1796323743,
+          "59.2"
+        ],
+        [
+          1796323744,
+          "59.165"
+        ],
+        [
+          1796323745,
+          "59.105"
+        ],
+        [
+          1796323746,
+          "59.10000000000001"
+        ],
+        [
+          1796323747,
+          "59.1"
+        ],
+        [
+          1796323748,
+          "59.1"
+        ],
+        [
+          1796323749,
+          "58.93"
+        ],
+        [
+          1796323750,
+          "58.949999999999996"
+        ],
+        [
+          1796323751,
+          "58.93"
+        ],
+        [
+          1796323752,
+          "58.9"
+        ],
+        [
+          1796323753,
+          "58.9"
+        ],
+        [
+          1796323754,
+          "58.9"
+        ],
+        [
+          1796323755,
+          "58.9"
+        ],
+        [
+          1796323756,
+          "58.8"
+        ],
+        [
+          1796323757,
+          "58.8"
+        ],
+        [
+          1796323758,
+          "58.8"
+        ],
+        [
+          1796323759,
+          "58.8"
+        ],
+        [
+          1796323760,
+          "58.8"
+        ],
+        [
+          1796323761,
+          "58.8"
+        ],
+        [
+          1796323762,
+          "58.8"
+        ],
+        [
+          1796323763,
+          "58.8"
+        ],
+        [
+          1796323764,
+          "58.8"
+        ],
+        [
+          1796323765,
+          "58.8"
+        ],
+        [
+          1796323766,
+          "58.6"
+        ],
+        [
+          1796323767,
+          "58.6"
+        ],
+        [
+          1796323768,
+          "58.5"
+        ],
+        [
+          1796323769,
+          "58.5"
+        ],
+        [
+          1796323770,
+          "58.5"
+        ],
+        [
+          1796323771,
+          "58.5"
+        ],
+        [
+          1796323772,
+          "58.5"
+        ],
+        [
+          1796323773,
+          "58.4"
+        ],
+        [
+          1796323774,
+          "58.5"
+        ],
+        [
+          1796323775,
+          "58.39999999999999"
+        ],
+        [
+          1796323776,
+          "58.39999999999999"
+        ],
+        [
+          1796323777,
+          "58.3"
+        ],
+        [
+          1796323778,
+          "58.2"
+        ],
+        [
+          1796323779,
+          "58.1"
+        ],
+        [
+          1796323780,
+          "58.1"
+        ],
+        [
+          1796323781,
+          "58.1"
+        ],
+        [
+          1796323782,
+          "58"
+        ],
+        [
+          1796323783,
+          "58"
+        ],
+        [
+          1796323784,
+          "58.1"
+        ],
+        [
+          1796323785,
+          "58.1"
+        ],
+        [
+          1796323786,
+          "58.2"
+        ],
+        [
+          1796323787,
+          "58.2"
+        ],
+        [
+          1796323788,
+          "58.2"
+        ],
+        [
+          1796323789,
+          "58.2"
+        ],
+        [
+          1796323790,
+          "58.2"
+        ],
+        [
+          1796323791,
+          "58.1"
+        ],
+        [
+          1796323792,
+          "58.1"
+        ],
+        [
+          1796323793,
+          "58.1"
+        ],
+        [
+          1796323794,
+          "58.2"
+        ],
+        [
+          1796323795,
+          "58.2"
+        ],
+        [
+          1796323796,
+          "58.2"
+        ],
+        [
+          1796323797,
+          "58.2"
+        ],
+        [
+          1796323798,
+          "58.2"
+        ],
+        [
+          1796323799,
+          "58.2"
+        ],
+        [
+          1796323800,
+          "58.1"
+        ],
+        [
+          1796323801,
+          "58.2"
+        ],
+        [
+          1796323802,
+          "58"
+        ],
+        [
+          1796323803,
+          "58.1"
+        ],
+        [
+          1796323804,
+          "58"
+        ],
+        [
+          1796323805,
+          "58"
+        ],
+        [
+          1796323806,
+          "58"
+        ],
+        [
+          1796323807,
+          "58"
+        ],
+        [
+          1796323808,
+          "58"
+        ],
+        [
+          1796323809,
+          "58"
+        ],
+        [
+          1796323810,
+          "58"
+        ],
+        [
+          1796323811,
+          "58.1"
+        ],
+        [
+          1796323812,
+          "58.1"
+        ],
+        [
+          1796323813,
+          "58.2"
+        ],
+        [
+          1796323814,
+          "58.1"
+        ],
+        [
+          1796323815,
+          "58.1"
+        ],
+        [
+          1796323816,
+          "58.1"
+        ],
+        [
+          1796323817,
+          "58.2"
+        ],
+        [
+          1796323818,
+          "58.2"
+        ],
+        [
+          1796323819,
+          "58.2"
+        ],
+        [
+          1796323820,
+          "58.3"
+        ],
+        [
+          1796323821,
+          "58.3"
+        ],
+        [
+          1796323822,
+          "58.3"
+        ],
+        [
+          1796323823,
+          "58.3"
+        ],
+        [
+          1796323824,
+          "58.4"
+        ],
+        [
+          1796323825,
+          "58.3"
+        ],
+        [
+          1796323826,
+          "58.3"
+        ],
+        [
+          1796323827,
+          "58.3"
+        ],
+        [
+          1796323828,
+          "58.9"
+        ],
+        [
+          1796323829,
+          "58.9"
+        ],
+        [
+          1796323830,
+          "58.9"
+        ],
+        [
+          1796323831,
+          "59"
+        ],
+        [
+          1796323832,
+          "59"
+        ],
+        [
+          1796323833,
+          "59"
+        ],
+        [
+          1796323834,
+          "59"
+        ],
+        [
+          1796323835,
+          "59.2"
+        ],
+        [
+          1796323836,
+          "59.2"
+        ],
+        [
+          1796323837,
+          "59.3"
+        ],
+        [
+          1796323838,
+          "59.3"
+        ],
+        [
+          1796323839,
+          "59.3"
+        ],
+        [
+          1796323840,
+          "59.3"
+        ],
+        [
+          1796323841,
+          "59.31499999999999"
+        ],
+        [
+          1796323842,
+          "59.4"
+        ],
+        [
+          1796323843,
+          "59.5"
+        ],
+        [
+          1796323844,
+          "59.7"
+        ],
+        [
+          1796323845,
+          "59.7"
+        ],
+        [
+          1796323846,
+          "59.754999999999995"
+        ],
+        [
+          1796323847,
+          "60.08999999999998"
+        ],
+        [
+          1796323848,
+          "60.1"
+        ],
+        [
+          1796323849,
+          "60.1"
+        ],
+        [
+          1796323850,
+          "60.3"
+        ],
+        [
+          1796323851,
+          "60.77"
+        ],
+        [
+          1796323852,
+          "612.1"
+        ],
+        [
+          1796323853,
+          "620"
+        ],
+        [
+          1796323854,
+          "624.7049999999998"
+        ],
+        [
+          1796323855,
+          "627.3849999999998"
+        ],
+        [
+          1796323856,
+          "634.4"
+        ],
+        [
+          1796323857,
+          "635.2"
+        ],
+        [
+          1796323858,
+          "638.8"
+        ],
+        [
+          1796323859,
+          "640.1499999999999"
+        ],
+        [
+          1796323860,
+          "641.6499999999999"
+        ],
+        [
+          1796323861,
+          "641.8"
+        ],
+        [
+          1796323862,
+          "642.4"
+        ],
+        [
+          1796323863,
+          "642.5999999999999"
+        ],
+        [
+          1796323864,
+          "644.825"
+        ],
+        [
+          1796323865,
+          "645.7"
+        ],
+        [
+          1796323866,
+          "647.9"
+        ],
+        [
+          1796323867,
+          "647.9"
+        ],
+        [
+          1796323868,
+          "648.55"
+        ],
+        [
+          1796323869,
+          "650.0500000000001"
+        ],
+        [
+          1796323870,
+          "652.4"
+        ],
+        [
+          1796323871,
+          "652.4"
+        ],
+        [
+          1796323872,
+          "652.5449999999998"
+        ],
+        [
+          1796323873,
+          "653.7049999999999"
+        ],
+        [
+          1796323874,
+          "655.1549999999999"
+        ],
+        [
+          1796323875,
+          "655.3"
+        ],
+        [
+          1796323876,
+          "655.3"
+        ],
+        [
+          1796323877,
+          "656.045"
+        ],
+        [
+          1796323878,
+          "657.1949999999999"
+        ],
+        [
+          1796323879,
+          "658"
+        ],
+        [
+          1796323880,
+          "658"
+        ],
+        [
+          1796323881,
+          "658.005"
+        ],
+        [
+          1796323882,
+          "658.035"
+        ],
+        [
+          1796323883,
+          "658.085"
+        ],
+        [
+          1796323884,
+          "658.1"
+        ],
+        [
+          1796323885,
+          "658.1"
+        ],
+        [
+          1796323886,
+          "658.25"
+        ],
+        [
+          1796323887,
+          "658.49"
+        ],
+        [
+          1796323888,
+          "658.7"
+        ],
+        [
+          1796323889,
+          "658.7"
+        ],
+        [
+          1796323890,
+          "658.7"
+        ],
+        [
+          1796323891,
+          "658.79"
+        ],
+        [
+          1796323892,
+          "659.58"
+        ],
+        [
+          1796323893,
+          "659.7"
+        ],
+        [
+          1796323894,
+          "659.7"
+        ],
+        [
+          1796323895,
+          "659.7"
+        ],
+        [
+          1796323896,
+          "659.7"
+        ],
+        [
+          1796323897,
+          "659.7"
+        ],
+        [
+          1796323898,
+          "659.7"
+        ],
+        [
+          1796323899,
+          "659.7"
+        ],
+        [
+          1796323900,
+          "659.8050000000001"
+        ],
+        [
+          1796323901,
+          "659.8050000000001"
+        ],
+        [
+          1796323902,
+          "659.7750000000001"
+        ],
+        [
+          1796323903,
+          "659.8050000000001"
+        ],
+        [
+          1796323904,
+          "659.7"
+        ],
+        [
+          1796323905,
+          "659.18"
+        ],
+        [
+          1796323906,
+          "659.0999999999999"
+        ],
+        [
+          1796323907,
+          "659.18"
+        ],
+        [
+          1796323908,
+          "659.18"
+        ],
+        [
+          1796323909,
+          "659.0999999999999"
+        ],
+        [
+          1796323910,
+          "659.0999999999999"
+        ],
+        [
+          1796323911,
+          "659.18"
+        ],
+        [
+          1796323912,
+          "659.0999999999999"
+        ],
+        [
+          1796323913,
+          "659.0999999999999"
+        ],
+        [
+          1796323914,
+          "659.18"
+        ],
+        [
+          1796323915,
+          "659.18"
+        ],
+        [
+          1796323916,
+          "658.5"
+        ],
+        [
+          1796323917,
+          "658.5"
+        ],
+        [
+          1796323918,
+          "658.66"
+        ],
+        [
+          1796323919,
+          "658.66"
+        ],
+        [
+          1796323920,
+          "658.5"
+        ],
+        [
+          1796323921,
+          "658.66"
+        ],
+        [
+          1796323922,
+          "659.7"
+        ],
+        [
+          1796323923,
+          "659.7"
+        ],
+        [
+          1796323924,
+          "659.7"
+        ],
+        [
+          1796323925,
+          "659.7"
+        ],
+        [
+          1796323926,
+          "658.985"
+        ],
+        [
+          1796323927,
+          "658.875"
+        ],
+        [
+          1796323928,
+          "659.415"
+        ]
+      ]
+    }
+  ],
+  "{service=\"lab14-app\"} |= \"demo-daurenuly-daulet-1\"": [
+    {
+      "stream": {
+        "detected_level": "info",
+        "project": "lab14",
+        "service": "lab14-app",
+        "service_name": "lab14-app"
+      },
+      "values": [
+        [
+          "1796323785708948870",
+          "{\"ts\": \"2026-12-03T18:49:45.708+00:00\", \"level\": \"INFO\", \"msg\": \"request\", \"request_id\": \"demo-daurenuly-daulet-1\", \"method\": \"GET\", \"path\": \"/api/orders\", \"status\": 200, \"duration_ms\": 29.2}"
+        ]
+      ]
+    }
+  ],
+  "{service=\"lab14-app\"} | json | request_id=\"8a3a98a496364260\"": [
+    {
+      "stream": {
+        "detected_level": "error",
+        "duration_ms": "13.5",
+        "level": "ERROR",
+        "method": "GET",
+        "msg": "request",
+        "path": "/api/orders",
+        "project": "lab14",
+        "request_id": "8a3a98a496364260",
+        "service": "lab14-app",
+        "service_name": "lab14-app",
+        "status": "503",
+        "ts": "2026-12-03T18:48:56.537+00:00"
+      },
+      "values": [
+        [
+          "1796323736537317766",
+          "{\"ts\": \"2026-12-03T18:48:56.537+00:00\", \"level\": \"ERROR\", \"msg\": \"request\", \"request_id\": \"8a3a98a496364260\", \"method\": \"GET\", \"path\": \"/api/orders\", \"status\": 503, \"duration_ms\": 13.5}"
+        ]
+      ]
+    },
+    {
+      "stream": {
+        "detected_level": "error",
+        "level": "ERROR",
+        "msg": "database timeout",
+        "project": "lab14",
+        "request_id": "8a3a98a496364260",
+        "service": "lab14-app",
+        "service_name": "lab14-app",
+        "ts": "2026-12-03T18:48:56.536+00:00"
+      },
+      "values": [
+        [
+          "1796323736537156259",
+          "{\"ts\": \"2026-12-03T18:48:56.536+00:00\", \"level\": \"ERROR\", \"msg\": \"database timeout\", \"request_id\": \"8a3a98a496364260\"}"
+        ]
+      ]
+    }
+  ]
+}

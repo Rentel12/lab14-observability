@@ -1,0 +1,298 @@
+{
+  "evaluated_at": 1796323776.493,
+  "queries": {
+    "up{job=\"lab14-app\"}": [
+      {
+        "metric": {
+          "__name__": "up",
+          "instance": "lab14-app:8000",
+          "job": "lab14-app"
+        },
+        "value": [
+          1796323776.493,
+          "1"
+        ]
+      }
+    ],
+    "http_requests_total{job=\"lab14-app\"}": [
+      {
+        "metric": {
+          "__name__": "http_requests_total",
+          "instance": "lab14-app:8000",
+          "job": "lab14-app",
+          "method": "GET",
+          "route": "/api/orders",
+          "status": "200"
+        },
+        "value": [
+          1796323776.493,
+          "458"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "http_requests_total",
+          "instance": "lab14-app:8000",
+          "job": "lab14-app",
+          "method": "POST",
+          "route": "/chaos",
+          "status": "200"
+        },
+        "value": [
+          1796323776.493,
+          "1"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "http_requests_total",
+          "instance": "lab14-app:8000",
+          "job": "lab14-app",
+          "method": "GET",
+          "route": "/api/orders",
+          "status": "503"
+        },
+        "value": [
+          1796323776.493,
+          "37"
+        ]
+      }
+    ],
+    "rate(http_requests_total{job=\"lab14-app\"}[1m])": [
+      {
+        "metric": {
+          "instance": "lab14-app:8000",
+          "job": "lab14-app",
+          "method": "GET",
+          "route": "/api/orders",
+          "status": "200"
+        },
+        "value": [
+          1796323776.493,
+          "5.327272727272727"
+        ]
+      },
+      {
+        "metric": {
+          "instance": "lab14-app:8000",
+          "job": "lab14-app",
+          "method": "POST",
+          "route": "/chaos",
+          "status": "200"
+        },
+        "value": [
+          1796323776.493,
+          "0"
+        ]
+      },
+      {
+        "metric": {
+          "instance": "lab14-app:8000",
+          "job": "lab14-app",
+          "method": "GET",
+          "route": "/api/orders",
+          "status": "503"
+        },
+        "value": [
+          1796323776.493,
+          "0.43636363636363634"
+        ]
+      }
+    ],
+    "sum by (route) (rate(http_requests_total{job=\"lab14-app\"}[1m]))": [
+      {
+        "metric": {
+          "route": "/api/orders"
+        },
+        "value": [
+          1796323776.493,
+          "5.763636363636364"
+        ]
+      },
+      {
+        "metric": {
+          "route": "/chaos"
+        },
+        "value": [
+          1796323776.493,
+          "0"
+        ]
+      }
+    ],
+    "sum(rate(http_requests_total{job=\"lab14-app\",status=~\"5..\"}[1m])) / sum(rate(http_requests_total{job=\"lab14-app\"}[1m]))": [
+      {
+        "metric": {},
+        "value": [
+          1796323776.493,
+          "0.07570977917981073"
+        ]
+      }
+    ],
+    "histogram_quantile(0.95, sum by (le) (rate(http_request_duration_seconds_bucket{job=\"lab14-app\"}[1m])))": [
+      {
+        "metric": {},
+        "value": [
+          1796323776.493,
+          "0.08532407407407408"
+        ]
+      }
+    ],
+    "job:http_request_duration_seconds:p95_1m": [
+      {
+        "metric": {
+          "__name__": "job:http_request_duration_seconds:p95_1m",
+          "job": "lab14-app"
+        },
+        "value": [
+          1796323776.493,
+          "0.08532407407407408"
+        ]
+      }
+    ],
+    "job:http_requests:rate1m": [
+      {
+        "metric": {
+          "__name__": "job:http_requests:rate1m",
+          "job": "lab14-app"
+        },
+        "value": [
+          1796323776.493,
+          "5.763636363636364"
+        ]
+      }
+    ],
+    "job:http_errors:ratio_rate1m": [
+      {
+        "metric": {
+          "__name__": "job:http_errors:ratio_rate1m",
+          "job": "lab14-app"
+        },
+        "value": [
+          1796323776.493,
+          "0.07570977917981073"
+        ]
+      }
+    ]
+  },
+  "rule_groups": [
+    {
+      "name": "lab14-alerts",
+      "file": "/etc/prometheus/rules.yml",
+      "rules": [
+        {
+          "state": "inactive",
+          "name": "AppDown",
+          "query": "up{job=\"lab14-app\"} == 0 or absent(up{job=\"lab14-app\"})",
+          "duration": 30,
+          "keepFiringFor": 0,
+          "labels": {
+            "severity": "page"
+          },
+          "annotations": {
+            "runbook_url": "https://github.com/Rentel12/lab14-observability/blob/main/runbooks/app-down.md",
+            "summary": "lab14-app: a target is down, or there are no targets at all"
+          },
+          "alerts": [],
+          "health": "ok",
+          "evaluationTime": 0.000505276,
+          "lastEvaluation": "2026-12-03T18:49:36.956487535Z",
+          "type": "alerting"
+        },
+        {
+          "state": "firing",
+          "name": "HighErrorRate",
+          "query": "job:http_errors:ratio_rate1m > 0.02 and job:http_requests:rate1m > 0.5",
+          "duration": 60,
+          "keepFiringFor": 0,
+          "labels": {
+            "severity": "page"
+          },
+          "annotations": {
+            "runbook_url": "https://github.com/Rentel12/lab14-observability/blob/main/runbooks/high-error-rate.md",
+            "summary": "5xx ratio is {{ $value | humanizePercentage }} (> 2%)"
+          },
+          "alerts": [
+            {
+              "labels": {
+                "alertname": "HighErrorRate",
+                "job": "lab14-app",
+                "severity": "page"
+              },
+              "annotations": {
+                "runbook_url": "https://github.com/Rentel12/lab14-observability/blob/main/runbooks/high-error-rate.md",
+                "summary": "5xx ratio is 7.571% (> 2%)"
+              },
+              "state": "firing",
+              "activeAt": "2026-12-03T18:48:26.954485861Z",
+              "value": "7.570977917981073e-02"
+            }
+          ],
+          "health": "ok",
+          "evaluationTime": 0.000390013,
+          "lastEvaluation": "2026-12-03T18:49:36.957002626Z",
+          "type": "alerting"
+        },
+        {
+          "state": "inactive",
+          "name": "HighLatencyP95",
+          "query": "job:http_request_duration_seconds:p95_1m{job=\"lab14-app\"} > 0.5",
+          "duration": 60,
+          "keepFiringFor": 0,
+          "labels": {
+            "severity": "ticket"
+          },
+          "annotations": {
+            "runbook_url": "https://github.com/Rentel12/lab14-observability/blob/main/runbooks/high-error-rate.md#highlatencyp95",
+            "summary": "p95 latency is {{ $value | humanizeDuration }} (> 500ms)"
+          },
+          "alerts": [],
+          "health": "ok",
+          "evaluationTime": 6.8003e-05,
+          "lastEvaluation": "2026-12-03T18:49:36.957399306Z",
+          "type": "alerting"
+        }
+      ],
+      "interval": 5,
+      "limit": 0,
+      "evaluationTime": 0.001197647,
+      "lastEvaluation": "2026-12-03T18:49:36.956272773Z"
+    },
+    {
+      "name": "lab14-recording",
+      "file": "/etc/prometheus/rules.yml",
+      "rules": [
+        {
+          "name": "job:http_requests:rate1m",
+          "query": "sum by (job) (rate(http_requests_total[1m]))",
+          "labels": {},
+          "health": "ok",
+          "evaluationTime": 0.001553306,
+          "lastEvaluation": "2026-12-03T18:49:36.494312793Z",
+          "type": "recording"
+        },
+        {
+          "name": "job:http_errors:ratio_rate1m",
+          "query": "sum by (job) (rate(http_requests_total{status=~\"5..\"}[1m])) / sum by (job) (rate(http_requests_total[1m]))",
+          "labels": {},
+          "health": "ok",
+          "evaluationTime": 0.000747477,
+          "lastEvaluation": "2026-12-03T18:49:36.495935975Z",
+          "type": "recording"
+        },
+        {
+          "name": "job:http_request_duration_seconds:p95_1m",
+          "query": "histogram_quantile(0.95, sum by (job, le) (rate(http_request_duration_seconds_bucket[1m])))",
+          "labels": {},
+          "health": "ok",
+          "evaluationTime": 0.000929142,
+          "lastEvaluation": "2026-12-03T18:49:36.496699798Z",
+          "type": "recording"
+        }
+      ],
+      "interval": 5,
+      "limit": 0,
+      "evaluationTime": 0.003431245,
+      "lastEvaluation": "2026-12-03T18:49:36.494211574Z"
+    }
+  ]
+}

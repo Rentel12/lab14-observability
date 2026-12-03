@@ -1,0 +1,4 @@
+﻿$ docker run --rm -v "${PWD}/monitoring:/m:ro" --entrypoint promtool prom/prometheus:v3.16.0 check rules /m/rules.yml
+Checking /m/rules.yml
+  SUCCESS: 6 rules found
+

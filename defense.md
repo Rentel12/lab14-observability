@@ -26,7 +26,7 @@
 
 ## 5. Alert timing
 
-**EN.** `for: 1m` keeps the alert pending until the condition has held across evaluations for one minute. It then fires. The scrape interval, evaluation interval, rate window and 10-second Alertmanager grouping delay determine when the webhook sees the alert.
+**EN.** `for: 1m` keeps the alert pending until the condition has held across evaluations for one minute. In this run, HighErrorRate went pending at 18:48:27 UTC, fired at 18:49:27 and reached the webhook at 18:49:37 with a 9.119% error ratio. The five-second scrape and evaluation intervals and the one-minute rate window affect detection. Alertmanager added its configured ten-second group wait.
 
 **RU.** При `for: 1m` алерт остаётся в pending, пока условие не выполняется непрерывно минуту на проверках. Затем состояние становится firing. На время доставки влияют интервалы сбора и вычисления, окно rate и 10 секунд ожидания группировки.
 
@@ -44,7 +44,7 @@
 
 ## 8. Request correlation
 
-**EN.** The ID is unique per request and would create unbounded label cardinality. Loki indexes low-cardinality labels and extracts the ID from JSON at query time. Copy a failing request's ID from the summary and filter on it to see both the timeout and the 503 summary.
+**EN.** The ID is unique per request and would create unbounded label cardinality. Loki indexes low-cardinality labels and extracts the ID from JSON at query time. For this run I copied ID `8a3a98a496364260` from a 503 summary and queried `{service="lab14-app"} | json | request_id="8a3a98a496364260"`. Loki returned the timeout and the 503 summary.
 
 **RU.** Уникальный ID создавал бы неограниченную кардинальность меток. Loki индексирует метки с малым числом значений и извлекает ID из JSON при запросе. Копируем ID запроса из 503 и находим обе записи: таймаут и итог запроса.
 

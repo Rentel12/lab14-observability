@@ -1,0 +1,48 @@
+$ docker compose down -v
+ Container lab14-webhook-1 Stopping 
+ Container lab14-alertmanager-1 Stopping 
+ Container lab14-alloy-1 Stopping 
+ Container lab14-prometheus-1 Stopping 
+ Container lab14-lab14-app-1 Stopping 
+ Container lab14-grafana-1 Stopping 
+ Container lab14-loki-1 Stopping 
+ Container lab14-prometheus-1 Stopped 
+ Container lab14-prometheus-1 Removing 
+ Container lab14-alertmanager-1 Stopped 
+ Container lab14-alertmanager-1 Removing 
+ Container lab14-prometheus-1 Removed 
+ Container lab14-alertmanager-1 Removed 
+ Container lab14-webhook-1 Stopped 
+ Container lab14-webhook-1 Removing 
+ Container lab14-webhook-1 Removed 
+ Container lab14-alloy-1 Stopped 
+ Container lab14-alloy-1 Removing 
+ Container lab14-lab14-app-1 Stopped 
+ Container lab14-lab14-app-1 Removing 
+ Container lab14-alloy-1 Removed 
+ Container lab14-lab14-app-1 Removed 
+ Container lab14-loki-1 Stopped 
+ Container lab14-loki-1 Removing 
+ Container lab14-loki-1 Removed 
+ Container lab14-grafana-1 Stopped 
+ Container lab14-grafana-1 Removing 
+ Container lab14-grafana-1 Removed 
+ Network lab14_default Removing 
+ Volume lab14_prometheus-data Removing 
+ Volume lab14_loki-data Removing 
+ Volume lab14_prometheus-data Removed 
+ Volume lab14_loki-data Removed 
+ Network lab14_default Removed
+
+$ docker image rm lab14-app:1.0.0
+Untagged: lab14-app:1.0.0
+Deleted: sha256:f7a0b9eb80de2d28552f2e57fba1ea9e551fa1c37253d4479823bf4a5c06211d
+
+$ docker ps -a --filter label=com.docker.compose.project=lab14
+CONTAINER ID   IMAGE     COMMAND   CREATED   STATUS    PORTS     NAMES
+
+$ docker volume ls --filter label=com.docker.compose.project=lab14
+DRIVER    VOLUME NAME
+
+$ docker network ls --filter label=com.docker.compose.project=lab14
+NETWORK ID   NAME      DRIVER    SCOPE
